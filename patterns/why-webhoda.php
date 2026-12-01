@@ -53,7 +53,7 @@
         <!-- wp:group {"className":"why-pillars","layout":{"type":"default"}} -->
         <div class="wp-block-group why-pillars">
 
-            <!-- Pillar 1 -->
+
             <!-- wp:group {"className":"why-pillar","layout":{"type":"default"}} -->
             <div class="wp-block-group why-pillar">
 
@@ -72,7 +72,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Pillar 2 -->
+
             <!-- wp:group {"className":"why-pillar","layout":{"type":"default"}} -->
             <div class="wp-block-group why-pillar">
 
@@ -91,7 +91,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Pillar 3 -->
+
             <!-- wp:group {"className":"why-pillar","layout":{"type":"default"}} -->
             <div class="wp-block-group why-pillar">
 
@@ -110,7 +110,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Pillar 4 -->
+
             <!-- wp:group {"className":"why-pillar","layout":{"type":"default"}} -->
             <div class="wp-block-group why-pillar">
 

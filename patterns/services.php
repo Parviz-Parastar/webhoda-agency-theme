@@ -39,7 +39,7 @@
         <!-- wp:group {"className":"services-grid","layout":{"type":"default"}} -->
         <div class="wp-block-group services-grid">
 
-            <!-- Service 1 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
@@ -65,7 +65,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Service 2 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
@@ -92,7 +92,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Service 3 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
@@ -117,7 +117,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Service 4 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
@@ -141,7 +141,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Service 5 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
@@ -165,7 +165,7 @@
             </div>
             <!-- /wp:group -->
 
-            <!-- Service 6 -->
+
             <!-- wp:group {"className":"service-card","layout":{"type":"default"}} -->
             <div class="wp-block-group service-card">
 
