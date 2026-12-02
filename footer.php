@@ -6,7 +6,14 @@
         <!-- Brand -->
         <div class="footer-brand">
 
-            <p class="footer-brand-name">WEBHODA</p>
+            <?php
+            $webhoda_logo = webhoda_get_brand_logo( true );
+            if ( $webhoda_logo ) :
+                echo $webhoda_logo; // Escaped by webhoda_get_brand_logo().
+            else :
+                ?>
+                <p class="footer-brand-name">WEBHODA</p>
+            <?php endif; ?>
 
             <p class="footer-tagline">
                 <?php echo esc_html__('مسیر هوشمندانه رشد کسب‌وکار', 'agency-theme'); ?>
@@ -57,7 +64,7 @@
             <ul class="footer-menu" role="list">
 
                 <li>
-                    <a href="<?php echo esc_url( home_url('/#services') ); ?>">
+                    <a href="<?php echo esc_url( webhoda_get_services_url() ); ?>">
                         <?php echo esc_html__('خدمات دیجیتال', 'agency-theme'); ?>
                     </a>
                 </li>

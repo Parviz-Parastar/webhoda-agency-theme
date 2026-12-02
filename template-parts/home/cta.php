@@ -6,11 +6,11 @@
  * above the footer.
  *
  * Copy: honest and professional; no guarantees of results (BRAND-004).
- * Buttons link only to real destinations (contact page, services section).
+ * Buttons link only to real destinations (contact page, services page).
  */
 
 $cta_contact_url = home_url('/contact/');
-$cta_services_url = home_url('/#services');
+$cta_services_url = webhoda_get_services_url();
 ?>
 
 <section id="cta" class="cta-section" aria-labelledby="cta-title">

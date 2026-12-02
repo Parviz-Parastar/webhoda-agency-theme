@@ -1,0 +1,536 @@
+/* Shared site header */
+
+#site-header {
+    position: relative;
+    z-index: 100;
+
+    width: 100%;
+
+    color: var(--color-white);
+
+    --ornament-corner-size: 46px;
+    background:
+        var(--webhoda-classic-top),
+        radial-gradient(ellipse at top, #20384c, #101f33 74%);
+    border-bottom: 3px double #bfa16d;
+}
+
+.header-inner {
+    min-height: 66px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: clamp(12px, 2vw, 32px);
+
+    direction: rtl;
+    max-width: 1360px;
+}
+
+.site-branding {
+    flex-shrink: 0;
+
+    direction: rtl;
+    text-align: start;
+    border-inline-end: 1px solid #c6a15b66;
+    padding-inline-end: clamp(14px, 2vw, 30px);
+}
+
+.brand-link {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 2px;
+
+    color: var(--color-white);
+
+    transition: color var(--transition-fast);
+}
+
+.brand-link:hover {
+    color: var(--color-gold);
+}
+
+.brand-name {
+    display: block;
+
+    font-family: var(--font-secondary);
+    font-size: 30px;
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: 2px;
+
+    color: var(--color-ivory);
+}
+
+.brand-tagline {
+    display: block;
+
+    direction: rtl;
+    text-align: left;
+
+    font-family: var(--font-primary);
+    font-size: 11px;
+    font-weight: 400;
+
+    color: var(--color-gold);
+    letter-spacing: 0;
+}
+
+.webhoda-menu-toggle {
+    display: none;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    padding: 9px;
+    background: transparent;
+    color: var(--color-ivory);
+    border: 1px solid #c6a15b88;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.webhoda-menu-toggle-bars { display: flex; flex-direction: column; justify-content: center; gap: 5px; height: 100%; }
+.webhoda-menu-toggle-bars span { display: block; width: 100%; border-top: 2px solid currentColor; }
+
+/* Primary navigation set in WordPress */
+
+.primary-navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 1;
+    min-width: 0;
+    gap: clamp(12px, 1.6vw, 24px);
+
+    direction: rtl;
+}
+
+
+/* WordPress Menu */
+
+.primary-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: clamp(12px, 1.6vw, 25px);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.primary-menu li {
+    position: relative;
+
+    margin: 0;
+    padding: 0;
+}
+
+.primary-menu a {
+    position: relative;
+
+    display: block;
+
+    padding: 10px 0;
+
+    color: var(--color-ivory);
+
+    font-size: clamp(14px, 1.1vw, 16px);
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition: color var(--transition-fast);
+}
+
+.primary-menu a::after {
+    content: "";
+
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+
+    width: 0;
+    height: 2px;
+
+    background-color: var(--color-gold);
+
+    transition: width var(--transition-fast);
+}
+
+.primary-menu a:hover,
+.primary-menu .current-menu-item > a,
+.primary-menu .current_page_item > a {
+    color: var(--color-gold);
+}
+
+.primary-menu a:hover::after,
+.primary-menu .current-menu-item > a::after,
+.primary-menu .current_page_item > a::after {
+    width: 100%;
+}
+
+/* Header search */
+
+.header-search {
+    display: flex;
+    align-items: center;
+
+    width: 112px;
+    margin-inline-start: auto;
+    height: 38px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(244, 235, 221, 0.3);
+    border-radius: 4px;
+
+    background-color: rgba(255, 255, 255, 0.04);
+
+    transition:
+        border-color var(--transition-fast),
+        background-color var(--transition-fast);
+}
+
+/*
+ * The form clips its children (overflow: hidden), so the focus indicator
+ * for the field is drawn on the form itself: a 2px gold ring
+ * (1px border + 1px shadow) around the whole search control.
+ */
+.header-search:focus-within {
+    border-color: var(--color-gold);
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 1px var(--color-gold);
+}
+
+.header-search-input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+
+    padding: 0 10px;
+
+    border: 0;
+    outline: none;
+
+    background: transparent;
+    color: var(--color-white);
+
+    font-family: var(--font-primary);
+    font-size: 12px;
+}
+
+.header-search-input::placeholder {
+    color: rgba(244, 235, 221, 0.65);
+}
+
+/* Indicator is provided by .header-search:focus-within above. */
+.header-search-input:focus-visible {
+    outline: none;
+    box-shadow: none;
+}
+
+.header-search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 38px;
+    height: 100%;
+
+    padding: 0;
+
+    border: 0;
+    background: transparent;
+
+    color: var(--color-gold);
+
+    cursor: pointer;
+
+    transition:
+        color var(--transition-fast),
+        background-color var(--transition-fast);
+}
+
+.header-search-button:hover {
+    color: var(--color-ivory);
+    background-color: rgba(198, 161, 91, 0.15);
+}
+
+/* Inset ring: an outside ring would be clipped by the form's overflow. */
+.header-search-button:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: -5px;
+    box-shadow: none;
+    background-color: rgba(198, 161, 91, 0.15);
+}
+
+/* Consultation link */
+
+.header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    gap: 7px;
+    white-space: nowrap;
+    padding-inline: clamp(12px, 1.5vw, 24px);
+    background: linear-gradient(180deg, #f8d99a, #d09a4d);
+    border: 1px solid #f7d996;
+    border-radius: 999px;
+    color: #111c32;
+    font-weight: 800;
+    box-shadow: 0 3px 9px #0003;
+    font-size: 13px;
+    transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.header-cta:hover {
+    background: #f8e6c3;
+}
+
+/* Shared site footer */
+
+#site-footer {
+    margin-top: auto;
+
+    color: var(--color-white);
+
+    direction: rtl;
+    text-align: start;
+    background:
+        var(--webhoda-corner-tl) left top / clamp(32px, 6vw, 76px) no-repeat,
+        var(--webhoda-corner-br) right bottom / clamp(32px, 6vw, 76px) no-repeat,
+        linear-gradient(90deg, #14283A59, #14283AD9 56%, #14283A5E),
+        var(--webhoda-modern) 24px 4px / 125px,
+        linear-gradient(120deg, #111c32, #142e44);
+    border-top: 3px double var(--color-gold);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+    padding-block: clamp(28px, 3vw, 42px);
+    gap: clamp(20px, 3vw, 36px);
+}
+
+.footer-grid > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.footer-brand-name {
+    margin: 0;
+
+    font-family: var(--font-secondary);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    color: var(--color-ivory);
+}
+
+.footer-tagline {
+    margin: 4px 0 0;
+
+    color: var(--color-gold);
+
+    font-size: 12px;
+}
+
+.footer-about {
+    max-width: 380px;
+    margin: 14px 0 0;
+}
+
+.footer-about,
+.footer-menu a {
+    color: var(--color-ivory);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.footer-heading {
+    margin: 0 0 14px;
+
+    color: #f0d18e;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.footer-heading::after {
+    content: "";
+    display: block;
+    width: 28px;
+    margin-block-start: 7px;
+    border-top: 1px solid #c6a15b88;
+}
+
+.footer-menu {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.footer-menu a {
+    transition: color var(--transition-fast);
+}
+
+.footer-menu a:hover {
+    color: var(--color-gold);
+}
+
+.footer-bottom {
+    padding-block: 12px;
+
+    border-top: 1px solid rgba(198, 161, 91, 0.35);
+
+    text-align: center;
+}
+
+.footer-copyright {
+    margin: 0;
+
+    color: rgba(244, 235, 221, 0.75);
+
+    font-size: 13px;
+}
+
+/* Approved brand lockup and native Custom Logo */
+
+.webhoda-brand-link {
+    display: inline-flex;
+    max-inline-size: 100%;
+    border-radius: 4px;
+}
+
+.webhoda-brand-link:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 4px;
+}
+
+.webhoda-brand-logo {
+    display: block;
+    inline-size: clamp(131px, 15vw, 179px);
+    max-inline-size: 100%;
+    block-size: auto;
+}
+
+.footer-brand > .webhoda-brand-logo {
+    inline-size: 190px;
+    margin-block-end: 12px;
+}
+
+.site-branding .custom-logo-link {
+    display: inline-block;
+}
+
+.site-branding .custom-logo {
+    max-width: 200px;
+    max-height: 64px;
+
+    width: auto;
+    height: auto;
+}
+
+@media (width > 900px) {
+    .footer-grid { grid-template-columns: 1.8fr repeat(2, 1fr); }
+    .footer-grid:has(.footer-nav) { grid-template-columns: 2fr repeat(3, 1fr); }
+    .footer-grid > :not(:first-child) {
+        border-inline-start: 1px solid #c6a15b66;
+        padding-inline-start: 20px;
+    }
+}
+
+@media (900px < width <= 1100px) {
+    .header-search { width: min(105px, 10vw); }
+}
+
+@media (max-width: 900px) {
+    .header-inner {
+        flex-wrap: wrap;
+        padding-block: 8px;
+        min-height: 62px;
+    }
+
+    .site-branding {
+        display: flex;
+        justify-content: center;
+        border: 0;
+        padding: 0;
+    }
+
+    .brand-link {
+        align-items: center;
+    }
+
+    .brand-tagline {
+        text-align: center;
+    }
+
+    .primary-navigation {
+        flex: 1 0 100%;
+        flex-flow: column wrap;
+        align-items: stretch;
+        justify-content: center;
+        gap: 12px;
+        padding-block: 10px;
+    }
+
+    .primary-menu { flex-direction: column; align-items: stretch; gap: 3px; }
+    .primary-menu a { font-size: 15px; padding: 10px; }
+    .header-search { width: min(100%, 260px); margin: 0; }
+    .header-cta { align-self: flex-start; }
+    .header-inner.menu-enhanced > .webhoda-menu-toggle { display: block; }
+    .header-inner.menu-enhanced > .primary-navigation:not(.webhoda-menu-open) { display: none; }
+}
+
+@media (max-width: 600px) {
+    .brand-name {
+        font-size: 27px;
+    }
+
+    .brand-tagline {
+        font-size: 10px;
+    }
+
+    .primary-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .header-cta { font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+    .header-search { max-width: 240px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .brand-link,
+    .primary-menu a,
+    .primary-menu a::after,
+    .header-search,
+    .header-search-button,
+    .header-cta,
+    .footer-menu a {
+        transition: none;
+    }
+}

@@ -30,7 +30,7 @@
             <!-- /wp:paragraph -->
 
             <!-- wp:paragraph {"className":"cta-button cta-button-secondary"} -->
-            <p class="cta-button cta-button-secondary"><a href="/#services">آشنایی با خدمات</a></p>
+            <p class="cta-button cta-button-secondary"><a href="<?php echo esc_url( wp_make_link_relative( webhoda_get_services_url() ) ); ?>">آشنایی با خدمات</a></p>
             <!-- /wp:paragraph -->
 
         </div>

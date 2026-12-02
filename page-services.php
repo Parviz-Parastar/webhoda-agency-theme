@@ -25,35 +25,11 @@ if ( ! function_exists( 'webhoda_get_services' ) ) {
     <?php while ( have_posts() ) : the_post(); ?>
 
         <!-- Page hero -->
-        <section class="services-page-hero">
-
-            <!-- Decorative arch motif -->
-            <svg
-                class="services-page-hero-pattern"
-                xmlns="http://www.w3.org/2000/svg"
-                width="100%"
-                height="100%"
-                aria-hidden="true"
-                focusable="false"
-            >
-                <defs>
-                    <pattern id="services-hero-tile" width="96" height="96" patternUnits="userSpaceOnUse">
-                        <g fill="none" stroke="currentColor" stroke-width="1">
-                            <rect x="24" y="24" width="48" height="48"></rect>
-                            <rect x="24" y="24" width="48" height="48" transform="rotate(45 48 48)"></rect>
-                        </g>
-                    </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#services-hero-tile)"></rect>
-            </svg>
+        <section class="services-page-hero webhoda-frame">
 
             <div class="container services-page-hero-inner">
 
-                <p class="services-page-eyebrow">
-                    <?php echo esc_html__( 'خدمات', 'agency-theme' ); ?>
-                </p>
-
-                <h1 class="services-page-title">
+                <h1 class="webhoda-section-heading services-page-title">
                     <?php the_title(); ?>
                 </h1>
 
@@ -71,7 +47,7 @@ if ( ! function_exists( 'webhoda_get_services' ) ) {
 
 
         <!-- Shared services grid -->
-        <section class="services-page-grid-section" aria-label="<?php echo esc_attr__( 'فهرست خدمات', 'agency-theme' ); ?>">
+        <section class="services-page-grid-section webhoda-ornament-field" aria-label="<?php echo esc_attr__( 'فهرست خدمات', 'agency-theme' ); ?>">
 
             <div class="container">
 

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <g id="quarter">
+      <path d="M48 5 61 18 57 30 48 37 39 30 35 18ZM48 11l7 9-7 12-7-12ZM48 32V15M61 18l14-2-2 14-16 0M73 30l9 5-11 6-14-1-9-3M57 30l-1 9" fill="none"/>
+      <path d="m48 17 2 4-2 4-2-4Z" fill="#F2D094"/>
+      <circle cx="66" cy="24" r="1.6" fill="#CC9E57"/>
+    </g>
+  </defs>
+  <path d="M48 2 62 16h18v18l14 14-14 14v18H62L48 94 34 80H16V62L2 48l14-14V16h18Z"
+        fill="#0F5962" stroke="#CF9951" stroke-width="2"/>
+  <path d="M48 5 61 18h17v17l13 13-13 13v17H61L48 91 35 78H18V61L5 48l13-13V18h17Z"
+        fill="none" stroke="#F4CF87" stroke-width="1.1"/>
+  <g stroke="#E7BA70" stroke-width=".9" stroke-linejoin="round">
+    <use href="#quarter"/><use href="#quarter" transform="rotate(90 48 48)"/>
+    <use href="#quarter" transform="rotate(180 48 48)"/><use href="#quarter" transform="rotate(270 48 48)"/>
+  </g>
+  <path d="m48 37 4 6h6l-3 5 3 5h-6l-4 6-4-6h-6l3-5-3-5h6Z" fill="#123F49" stroke="#F2D094"/>
+  <circle cx="48" cy="48" r="2.5" fill="#F2D094"/>
+</svg>

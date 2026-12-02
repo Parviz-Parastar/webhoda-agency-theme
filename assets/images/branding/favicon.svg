@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>WEBHODA</title>
+  <rect width="64" height="64" rx="13" fill="#111c32"/>
+  <path d="M18 23a14 14 0 0 1 28 0M32 9c-4 3-7 8-7 14m7-14c4 3 7 8 7 14M21 17q11 5 22 0M46 15c9 0 11 5 7 9-4 4-12 6-19 7M18 27c-9 4-11 9-5 11" fill="none" stroke="#eaca83" stroke-width="1.6" stroke-linecap="round"/>
+  <path fill="#eaca83" d="M10 24h9q3 0 4 3l4 10 5-13 5 13 4-10q1-3 4-3h9q-4 3-6 7l-7 14h-6l-3-8-3 8h-6l-7-14q-2-4-6-7Z"/>
+  <path fill="#fff0bc" d="M32 32q2 5 5 7l-3-1q0 8 10 11-8-1-12-7-4 6-12 7 10-3 10-11l-3 1q3-2 5-7Zm0 15q2 4 6 5-4 1-6 6-2-5-6-6 4-1 6-5Zm0-33 1 5 4 1-4 1-1 5-1-5-4-1 4-1Z"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <path id="star" d="M50 2 64.06 16.06H83.94V35.94L98 50 83.94 64.06V83.94H64.06L50 98 35.94 83.94H16.06V64.06L2 50l14.06-14.06V16.06h19.88Z"/>
+    <linearGradient id="field" x2="1" y2="1">
+      <stop stop-color="#176F70"/><stop offset="1" stop-color="#083746"/>
+    </linearGradient>
+  </defs>
+  <use href="#star" fill="url(#field)" stroke="#AB7835" stroke-width="2"/>
+  <use href="#star" transform="translate(3 3) scale(.94)" fill="none" stroke="#F7D79A" stroke-width="1.6"/>
+  <use href="#star" transform="translate(7 7) scale(.86)" fill="none" stroke="#D0A766" stroke-opacity=".67" stroke-width=".9"/>
+  <path d="m50 12 5 5-5 5-5-5Zm38 38-5 5-5-5 5-5ZM50 88l-5-5 5-5 5 5ZM12 50l5-5 5 5-5 5Z"
+        fill="none" stroke="#E9C888" stroke-opacity=".72" stroke-width=".8"/>
+</svg>

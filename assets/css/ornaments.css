@@ -1,0 +1,90 @@
+/* Reusable artwork. The SVG view fragments keep mirrored pieces in one file. */
+:root {
+    --webhoda-divider: url("../images/ornaments/classic-divider.svg");
+    --webhoda-corner-tl: url("../images/ornaments/classic-corners.svg#top-left");
+    --webhoda-corner-tr: url("../images/ornaments/classic-corners.svg#top-right");
+    --webhoda-corner-bl: url("../images/ornaments/classic-corners.svg#bottom-left");
+    --webhoda-corner-br: url("../images/ornaments/classic-corners.svg#bottom-right");
+    --webhoda-finial-left: url("../images/ornaments/classic-finials.svg#left");
+    --webhoda-finial-right: url("../images/ornaments/classic-finials.svg#right");
+    --webhoda-gereh: url("../images/ornaments/geometric-gereh.svg");
+    --webhoda-shamsa: url("../images/ornaments/geometric-shamsa.svg");
+    --webhoda-badge: url("../images/ornaments/geometric-badge.svg");
+    --webhoda-modern: url("../images/ornaments/modern-grid.svg");
+    --webhoda-badge-layer: var(--webhoda-badge) center / contain no-repeat;
+    --panel: #fff9f0;
+    --panel-edge: #cfaa73;
+    --gold-ink: #795019;
+    --panel-highlight: #fff8ec;
+    --panel-trim: #c6a15b73;
+    --panel-radius: 19px 12px;
+    --direction-marker: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m10.5 5-4 4 4 4' fill='none' stroke='%23745020' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    --card-surface: linear-gradient(145deg, #fffbf4, #f0e4d5);
+}
+
+:where(.wp-block-group, .webhoda-frame, .service-card, .portfolio-empty-icon, .cta-inner, #site-header, #site-footer) {
+    --webhoda-classic-top:
+        var(--webhoda-corner-tl) left top / var(--ornament-corner-size, 54px) no-repeat,
+        var(--webhoda-corner-tr) right top / var(--ornament-corner-size, 54px) no-repeat;
+    --webhoda-classic-frame:
+        var(--webhoda-classic-top),
+        var(--webhoda-corner-bl) left bottom / var(--ornament-corner-size, 54px) no-repeat,
+        var(--webhoda-corner-br) right bottom / var(--ornament-corner-size, 54px) no-repeat;
+    --webhoda-classic-ends:
+        var(--webhoda-finial-left) left center / var(--ornament-end-size, 55px) auto no-repeat,
+        var(--webhoda-finial-right) right center / var(--ornament-end-size, 55px) auto no-repeat;
+}
+
+.is-style-webhoda-classic {
+    --webhoda-ornament-field: var(--webhoda-gereh);
+    --webhoda-ornament-frame: var(--webhoda-classic-frame);
+    --webhoda-ornament-ends: var(--webhoda-classic-ends);
+    --webhoda-ornament-rule: var(--webhoda-divider);
+    --webhoda-ornament-edge: #C6A15B;
+}
+
+.is-style-webhoda-geometric {
+    --webhoda-ornament-field: var(--webhoda-gereh);
+    --webhoda-ornament-frame: var(--webhoda-shamsa) top 7px right 7px / 22px no-repeat;
+    --webhoda-ornament-ends:
+        var(--webhoda-shamsa) left 8px center / var(--ornament-end-size, 28px) no-repeat,
+        var(--webhoda-shamsa) right 8px center / var(--ornament-end-size, 28px) no-repeat;
+    --webhoda-ornament-rule: var(--webhoda-shamsa);
+    --webhoda-ornament-edge: #B88742;
+}
+
+.is-style-webhoda-modern {
+    --webhoda-ornament-field: var(--webhoda-modern);
+    --webhoda-ornament-frame: var(--webhoda-modern) top right / 96px no-repeat;
+    --webhoda-ornament-ends:
+        var(--webhoda-modern) left center / var(--ornament-end-size, 60px) no-repeat,
+        var(--webhoda-modern) right center / var(--ornament-end-size, 60px) no-repeat;
+    --webhoda-ornament-rule: var(--webhoda-shamsa);
+    --webhoda-ornament-edge: #176F70;
+}
+
+/* Native Group styles for author-built frames and cards. Section layouts set their own spacing. */
+:where(:is(.wp-block-group, .webhoda-frame):is(.is-style-webhoda-classic, .is-style-webhoda-geometric, .is-style-webhoda-modern)):not(
+    :is(.hero-section, .services-section, .service-card, .portfolio-section, .why-section, .webhoda-process, .webhoda-trust, .cta-section)
+) {
+    --ornament-corner-size: 43px;
+    padding: clamp(20px, 3vw, 42px);
+    border: 1px solid var(--webhoda-ornament-edge);
+    border-radius: 14px;
+    background:
+        var(--webhoda-ornament-frame),
+        linear-gradient(110deg, #FFFBF4D9, #FFFBF4 65%),
+        var(--webhoda-ornament-field) center / 112px,
+        #F4EBDD;
+}
+
+/* An ornamented field for template sections and editable section patterns. */
+.webhoda-ornament-field,
+.cta-section,
+:is(.services-section, .portfolio-section, .webhoda-process, .webhoda-trust) {
+    background-color: #f8f1e8;
+    background-image:
+        linear-gradient(90deg, #F8F1E829, #F8F1E8D9 50%, #F8F1E829),
+        var(--webhoda-ornament-field, var(--webhoda-gereh));
+    background-size: auto, 112px;
+}

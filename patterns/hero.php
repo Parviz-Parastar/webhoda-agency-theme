@@ -54,7 +54,7 @@
                     <!-- /wp:paragraph -->
 
                     <!-- wp:paragraph {"className":"hero-button hero-button-secondary"} -->
-                    <p class="hero-button hero-button-secondary"><a href="#services">آشنایی با خدمات</a></p>
+                    <p class="hero-button hero-button-secondary"><a href="<?php echo esc_url( wp_make_link_relative( webhoda_get_services_url() ) ); ?>">آشنایی با خدمات</a></p>
                     <!-- /wp:paragraph -->
 
                 </div>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 302" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ivory" x2="0%" y2="100%">
+      <stop stop-color="#fffbf3"/>
+      <stop offset="1" stop-color="#f0e3ce"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#9c6d32"/>
+      <stop offset=".22" stop-color="#e4c98d"/>
+      <stop offset=".5" stop-color="#b58743"/>
+      <stop offset=".78" stop-color="#e4c98d"/>
+      <stop offset="1" stop-color="#9c6d32"/>
+    </linearGradient>
+    <linearGradient id="turquoise">
+      <stop stop-color="#0c4555"/>
+      <stop offset=".21" stop-color="#176f70"/>
+      <stop offset=".5" stop-color="#0c505c"/>
+      <stop offset=".79" stop-color="#176f70"/>
+      <stop offset="1" stop-color="#0c4555"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ivory)" stroke="url(#gold)" stroke-width="2" vector-effect="non-scaling-stroke"
+        d="M4 256V113C4 91 22 74 50 68C61 48 82 37 118 37H182C197 19 225 10 262 10H476Q494 10 500 2Q506 10 524 10H738C775 10 803 19 818 37H882C918 37 939 48 950 68C978 74 996 91 996 113V256
+           C936 245 892 255 848 265C727 289 602 295 500 295S273 289 152 265C108 255 64 245 4 256Z"/>
+  <path fill="none" stroke="#f6db9e" stroke-width="1.15" vector-effect="non-scaling-stroke"
+        d="M8 248V113C8 93 24 78 53 72C64 52 86 41 118 41H184C199 23 228 14 262 14H476Q492 14 500 7Q508 14 524 14H738C772 14 801 23 816 41H882C914 41 936 52 947 72C976 78 992 93 992 113V248"/>
+  <path fill="none" stroke="#b48546" stroke-opacity=".64" stroke-width=".65" vector-effect="non-scaling-stroke"
+        d="M12 235V115C12 96 28 81 56 76C68 57 88 45 118 45H186C201 27 229 18 262 18H473Q490 18 500 12Q510 18 527 18H738C771 18 799 27 814 45H882C912 45 932 57 944 76C972 81 988 96 988 115V235"/>
+  <path fill="url(#turquoise)" stroke="url(#gold)" stroke-width="1.7" vector-effect="non-scaling-stroke"
+        d="M5 241C67 232 107 246 154 256C274 282 397 291 500 291S726 282 846 256C893 246 933 232 995 241V255
+           C935 244 891 255 848 265C727 289 602 295 500 295S273 289 152 265C109 255 65 244 5 255Z"/>
+  <path fill="none" stroke="#f4d89b" stroke-width=".8" vector-effect="non-scaling-stroke"
+        d="M7 243C66 234 108 248 154 258C274 283 398 292 500 292S726 283 846 258C892 248 934 234 993 243"/>
+  <path fill="none" stroke="#e9c584" stroke-width=".9" vector-effect="non-scaling-stroke"
+        d="M7 253C66 242 109 253 153 263C274 287 397 293 500 293S726 287 847 263C891 253 934 242 993 253"/>
+  <path fill="none" stroke="#8db7a5" stroke-opacity=".72" stroke-width=".7" vector-effect="non-scaling-stroke"
+        d="M7 248C64 237 108 251 154 260C275 285 398 292 500 292S725 285 846 260C892 251 936 237 993 248"/>
+</svg>

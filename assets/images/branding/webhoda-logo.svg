@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="105 28 918 750" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">هدی — WEBHODA</title>
+  <defs>
+    <clipPath id="globe-clip" clipPathUnits="userSpaceOnUse">
+      <ellipse cx="646" cy="319" rx="184" ry="165"/>
+    </clipPath>
+    <linearGradient id="letter-gold" x1="12%" y1="4%" x2="84%" y2="100%">
+      <stop stop-color="#F5E1AC"/><stop offset=".24" stop-color="#C6A15B"/>
+      <stop offset=".45" stop-color="#9A7134"/><stop offset=".58" stop-color="#E4BC70"/>
+      <stop offset=".77" stop-color="#F5D995"/><stop offset="1" stop-color="#9D7134"/>
+    </linearGradient>
+    <linearGradient id="upper-gold" gradientUnits="userSpaceOnUse" x1="330" y1="145" x2="560" y2="465">
+      <stop stop-color="#F5E1AC"/><stop offset=".24" stop-color="#C6A15B"/>
+      <stop offset=".46" stop-color="#E9C880"/><stop offset=".7" stop-color="#B48946"/>
+      <stop offset=".9" stop-color="#EFCC86"/><stop offset="1" stop-color="#C6A15B"/>
+    </linearGradient>
+    <linearGradient id="edge-light" x1="17%" y1="0%" x2="76%" y2="100%">
+      <stop stop-color="#F8EAC4"/><stop offset=".42" stop-color="#E9C883"/>
+      <stop offset=".72" stop-color="#805B2E"/><stop offset="1" stop-color="#F2D796"/>
+    </linearGradient>
+    <linearGradient id="inlay-teal" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop stop-color="#111C32"/><stop offset=".56" stop-color="#176F70"/><stop offset="1" stop-color="#111C32"/>
+    </linearGradient>
+    <radialGradient id="ocean-depth" cx="37%" cy="27%" r="82%">
+      <stop stop-color="#318183"/><stop offset=".43" stop-color="#176F70"/><stop offset="1" stop-color="#111C32"/>
+    </radialGradient>
+    <linearGradient id="land-gold" gradientUnits="userSpaceOnUse" x1="550" y1="160" x2="750" y2="430">
+      <stop stop-color="#EBD49B"/><stop offset=".48" stop-color="#C6A15B"/><stop offset="1" stop-color="#8D683D"/>
+    </linearGradient>
+    <linearGradient id="orbit-gold" x1="15%" y1="100%" x2="90%" y2="0%">
+      <stop stop-color="#C6A15B"/><stop offset=".62" stop-color="#F3DCA4"/><stop offset="1" stop-color="#B98B46"/>
+    </linearGradient>
+    <radialGradient id="star-gold">
+      <stop stop-color="#FFF9E8"/><stop offset=".46" stop-color="#FFF3D2"/><stop offset="1" stop-color="#F3DCA4" stop-opacity=".3"/>
+    </radialGradient>
+    <clipPath id="yeh-interior"><use href="#yeh"/></clipPath>
+    <clipPath id="w-interior"><use href="#w"/></clipPath>
+    <clipPath id="heh-dal-interior"><use href="#heh-dal" clip-rule="evenodd"/></clipPath>
+    <path id="upper-inlay-shape" d="M196 460 C234 382 350 261 459 218 C491 205 514 197 535 187 C502 216 477 248 465 280 C406 294 349 322 301 361 C254 399 220 436 196 460 Z"/>
+    <clipPath id="upper-inlay-clip"><use href="#upper-inlay-shape"/></clipPath>
+    <path id="illumination-leaf" d="M0 0 Q4 -6 10 -6 Q6 -1 0 0 M3 0 Q8 1 12 5 Q5 5 3 0 Z"/>
+    <path id="lower-inlay-shape" d="M271 748 C309 698 363 659 420 632 C458 615 498 610 542 615 C584 620 622 627 662 620 C628 643 585 650 534 657 C432 666 341 694 271 748 Z"/>
+    <clipPath id="lower-inlay-clip"><use href="#lower-inlay-shape"/></clipPath>
+    <radialGradient id="star-halo" gradientUnits="userSpaceOnUse" cx="878" cy="193" r="61">
+      <stop stop-color="#FFDEA0" stop-opacity=".82"/><stop offset=".16" stop-color="#FFD080" stop-opacity=".63"/>
+      <stop offset=".36" stop-color="#F5AC52" stop-opacity=".32"/><stop offset=".72" stop-color="#DB8B30" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="star-rays" gradientUnits="userSpaceOnUse" cx="878" cy="193" r="61">
+      <stop stop-color="#FFF5DB"/><stop offset=".22" stop-color="#F8D78E"/>
+      <stop offset=".58" stop-color="#EABA66" stop-opacity=".48"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lower-recess" gradientUnits="userSpaceOnUse" x1="435" y1="613" x2="454" y2="666">
+      <stop stop-color="#111C32"/><stop offset=".4" stop-color="#176F70"/><stop offset=".68" stop-color="#176F70"/><stop offset="1" stop-color="#153B48"/>
+    </linearGradient>
+    <linearGradient id="lower-bevel" gradientUnits="userSpaceOnUse" x1="433" y1="619" x2="453" y2="665">
+      <stop stop-color="#FFF0BA"/><stop offset=".25" stop-color="#EAC27A"/>
+      <stop offset=".44" stop-color="#8D5D32"/><stop offset=".63" stop-color="#704825"/><stop offset=".85" stop-color="#F9D88D"/><stop offset="1" stop-color="#FFF0B2"/>
+    </linearGradient>
+    <linearGradient id="dal-contact-shadow" gradientUnits="userSpaceOnUse" x1="619" y1="658" x2="774" y2="577">
+      <stop stop-color="#6B4424" stop-opacity="0"/><stop offset=".42" stop-color="#5B351C" stop-opacity=".64"/>
+      <stop offset=".73" stop-color="#35251C" stop-opacity=".89"/><stop offset="1" stop-color="#35251C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dal-raised-face" gradientUnits="userSpaceOnUse" x1="700" y1="570" x2="743" y2="626">
+      <stop stop-color="#F7D98F"/><stop offset=".44" stop-color="#DAB46E"/><stop offset=".72" stop-color="#C6A15B"/><stop offset="1" stop-color="#976334"/>
+    </linearGradient>
+    <radialGradient id="orbit-star-reflection" gradientUnits="userSpaceOnUse" cx="878" cy="193" r="60" gradientTransform="translate(0 77.2) scale(1 .6)">
+      <stop stop-color="#FFF4CF" stop-opacity=".93"/><stop offset=".2" stop-color="#F9DE9E" stop-opacity=".84"/>
+      <stop offset=".48" stop-color="#ECB358" stop-opacity=".55"/><stop offset="1" stop-color="#EAA44D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lower-gold-return" gradientUnits="userSpaceOnUse" x1="470" y1="653" x2="480" y2="683">
+      <stop stop-color="#FFF0B8" stop-opacity=".9"/><stop offset=".29" stop-color="#E7B865" stop-opacity=".74"/>
+      <stop offset=".61" stop-color="#926133" stop-opacity=".68"/><stop offset="1" stop-color="#6F492A" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lower-flower-gold">
+      <stop stop-color="#FFF1B9"/><stop offset=".63" stop-color="#F5D17C"/><stop offset="1" stop-color="#C6A15B"/>
+    </radialGradient>
+    <linearGradient id="dal-shoulder-light" gradientUnits="userSpaceOnUse" x1="748" y1="613" x2="790" y2="636">
+      <stop stop-color="#F7CA77" stop-opacity=".62"/><stop offset=".48" stop-color="#D29549" stop-opacity=".31"/><stop offset="1" stop-color="#B0793A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g id="orbit-back" fill="url(#orbit-gold)">
+    <path id="orbit-back-surface" d="M776 202 C855 184 940 182 961 215 C968 224 970 233 966 243 L953 243 C956 235 955 226 950 220 C930 192 855 191 776 206 Z"/>
+  </g>
+
+  <g id="globe">
+    <ellipse cx="646" cy="319" rx="184" ry="165" fill="url(#ocean-depth)"/>
+    <g clip-path="url(#globe-clip)">
+      <g id="geographic-grid" fill="none" stroke="#C6A15B" stroke-width="2" opacity=".32">
+        <path d="M482 252 Q646 279 810 252 M461 300 Q646 335 831 300 M461 351 Q646 388 831 351 M477 400 Q646 431 815 400 M514 445 Q646 467 778 445"/>
+        <path d="M646 154 C601 177 599 455 646 484 M646 154 C707 175 718 448 646 484 M646 154 C500 169 454 437 646 484 M646 154 C783 166 840 438 646 484"/>
+      </g>
+      <g id="continents" fill="url(#land-gold)" opacity=".94">
+        <path id="north-america" d="M472 232 L494 216 L522 212 L536 197 L559 185 L580 183 L591 190 L579 201 L567 203 L560 216 L574 219 L571 232 L555 242 L550 253 L535 258 L524 271 L522 280 L531 292 L540 292 L544 301 L537 305 L527 298 L516 287 L504 286 L496 277 L482 268 Z"/>
+        <path id="greenland" d="M597 179 L619 172 L649 173 L654 180 L642 187 L635 201 L618 208 L607 204 L606 194 L594 187 Z"/>
+        <path id="south-america" d="M543 296 L558 301 L569 314 L583 320 L595 330 L591 344 L581 352 L575 365 L566 371 L560 387 L547 399 L543 390 L544 378 L536 363 L537 347 L524 335 L522 321 L531 305 Z"/>
+        <path id="eurasia" d="M652 248 L659 236 L668 234 L670 224 L682 221 L692 201 L704 198 L701 212 L716 216 L727 206 L719 193 L731 187 L745 196 L762 196 L772 208 L792 214 L811 234 L826 252 L829 282 L818 291 L816 308 L805 303 L797 286 L786 283 L777 272 L763 272 L759 284 L748 295 L740 278 L729 265 L717 267 L706 253 L694 256 L685 249 L676 252 L668 247 L659 253 Z"/>
+        <path id="africa" d="M660 255 L675 252 L685 260 L703 261 L714 273 L726 278 L732 293 L747 294 L738 307 L731 316 L729 335 L716 347 L708 365 L697 360 L686 346 L685 326 L677 312 L663 312 L649 305 L638 294 L641 278 L649 267 Z"/>
+        <path id="islands-and-oceania" d="M740 337 L745 328 L746 340 L741 350 Z M770 298 L786 310 L794 311 L797 319 L783 317 L774 311 Z M801 327 L814 328 L823 335 L816 340 L803 336 Z M805 352 L818 345 L831 350 L845 359 L838 374 L825 379 L812 377 L804 366 Z"/>
+      </g>
+      <g id="global-connections" fill="none" stroke="#111C32" stroke-width="2.5" stroke-linecap="round" opacity=".55">
+        <path d="M518 250 Q600 184 674 231 Q722 213 778 254 M518 250 Q548 274 562 337 M674 231 Q700 264 698 309"/>
+        <g fill="#111C32" stroke="none">
+          <circle cx="518" cy="250" r="4.5"/>
+          <circle cx="674" cy="231" r="4.5"/>
+          <circle cx="778" cy="254" r="4.5"/>
+          <circle cx="562" cy="337" r="4.5"/>
+          <circle cx="698" cy="309" r="4.5"/>
+        </g>
+      </g>
+    </g>
+    <ellipse cx="646" cy="319" rx="184" ry="165" fill="none" stroke="#C6A15B" stroke-width="3"/>
+  </g>
+
+  <g id="orbit-front" fill="url(#orbit-gold)">
+    <path d="M953 240 C939 277 876 308 801 335 C709 368 595 398 459 415 C575 410 700 385 806 349 C889 321 954 284 966 243 Z"/>
+  </g>
+
+  <g id="orbit-star-light">
+    <use href="#orbit-back-surface" fill="url(#orbit-star-reflection)"/>
+  </g>
+
+  <g id="guidance-star" fill="url(#star-rays)">
+    <circle cx="878" cy="193" r="61" fill="url(#star-halo)"/>
+    <path id="star-primary-rays" d="M878 133 Q879 185 881.7 190 Q889 192 929 193 Q888 194 881.7 196 Q879 202 878 253 Q877 203 874.3 196 Q868 194 827 193 Q869 192 874.3 190 Q877 184 878 133 Z"/>
+    <path id="star-diagonal-rays" d="M853 168 L878 190.9 L903 168 L880.1 193 L903 218 L878 195.1 L853 218 L875.9 193 Z" opacity=".72"/>
+    <circle cx="878" cy="193" r="4.5" fill="url(#star-gold)"/>
+    <circle cx="878" cy="193" r="2.35" fill="#FFFBED"/>
+  </g>
+
+  <g id="lettering" fill="url(#letter-gold)">
+    <path id="yeh" fill="url(#upper-gold)" d="
+      M813 41
+      C823 96 791 130 741 141
+      C685 153 615 153 548 171
+      C506 199 477 249 466 289
+      C410 303 355 326 306 365
+      C259 402 219 444 197 470
+      C182 523 204 572 255 584
+      C323 602 420 571 462 535
+      C442 508 402 499 356 498
+      C324 497 290 504 271 520
+      C294 478 332 452 377 450
+      C429 447 470 471 478 511
+      C490 565 450 605 393 635
+      C353 656 300 669 254 664
+      C177 659 120 613 118 543
+      C115 475 159 404 222 341
+      C312 248 428 176 534 145
+      C609 122 677 120 738 109
+      C779 102 804 85 813 41 Z"/>
+    <path id="w" d="
+      M271 520
+      C282 493 306.1232 462.4918 326.664 444.331
+      C352.34 421.63 383.7 407.7 418 407
+      C482 406 520 453 556 538
+      C566 515 581 483 593 460
+      C586 450 579 445 572 444
+      C575 431 585 424 590 412
+      C621 422 647 478 671 539
+      C694 492 712 451 742 426
+      C762 410 785 406 805 413
+      C777 419 754 445 732 480
+      C706 523 683 565 662 603
+      C645 560 625 517 606 482
+      C587 523 574 566 553 604
+      C530 556 505 505 479 468
+      C460 440 432 430 401 432
+      C371.48 432.72 345.0704 442.2528 322.144448 457.612416
+      C303.803686 469.900109 283 505.52 271 520 Z"/>
+    <path id="heh-dal" fill-rule="evenodd" d="
+      M869 353
+      C867 384 895 406 931 429
+      C976 459 1007 496 1009 537
+      C1012 582 993 615 963 629
+      C934 643 913 625 880 626
+      C830 626 791 648 744 663
+      C691 680 643 686 582 683
+      C456 681 344 699 260 765
+      C284 705 344 658 401 630
+      C451 606 487 599 541 605
+      C602 612 655 625 707 595
+      C732 575 747 554 734 529
+      C731 524 728 518 728 513
+      C739 502 749 489 755 477
+      C764 498 774 526 770 551
+      C767 571 756 593 741 609
+      C766 596 795 584 819 573
+      C796 568 782 547 783 518
+      C784 484 806 449 843 424
+      C835 402 848 376 869 353 Z
+      M851 450
+      C831 461 813 477 809 499
+      C805 522 820 535 842 534
+      C869 533 892 508 891 479
+      C875 472 861 463 851 450 Z
+      M910 490
+      C911 517 903 540 887 555
+      C919 553 944 564 967 560
+      C990 555 982 541 963 524
+      C945 509 930 499 910 490 Z"/>
+    <g id="letter-finishing" fill="none" stroke="url(#edge-light)" stroke-width="4">
+      <use href="#yeh" clip-path="url(#yeh-interior)"/>
+      <use href="#w" clip-path="url(#w-interior)"/>
+      <use href="#heh-dal" clip-path="url(#heh-dal-interior)"/>
+    </g>
+    <g id="upper-yeh-inlay" clip-path="url(#yeh-interior)">
+      <use href="#upper-inlay-shape" fill="url(#inlay-teal)" stroke="url(#edge-light)" stroke-width="1.7"/>
+      <g id="upper-yeh-illumination" clip-path="url(#upper-inlay-clip)" fill="#C6A15B" opacity=".87">
+        <path d="M213 437 C264 377 339 308 437 261 C452 253 464 244 475 231" fill="none" stroke="#E7BF73" stroke-width="1.45"/>
+        <use href="#illumination-leaf" transform="translate(234 413) rotate(-50) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(252 392) rotate(-48) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(271 374) rotate(-47) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(291 355) rotate(-43) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(313 337) rotate(-41) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(335 319) rotate(-39) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(359 302) rotate(-34) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(383 287) rotate(-31) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(407 274) rotate(-27) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(431 262) rotate(-28) scale(1.55)"/>
+        <use href="#illumination-leaf" transform="translate(454 249) rotate(-36) scale(1.55)"/>
+      </g>
+    </g>
+    <g id="lower-illumination" clip-path="url(#heh-dal-interior)" fill="#EAC77F">
+      <path id="lower-gold-return-face" d="M300 728 C366 689 445 665 536 654 C583 648 623 638 651 626 C626 646 587 660 536 669 C441 674 362 697 300 728 Z" fill="url(#lower-gold-return)"/>
+      <use href="#lower-inlay-shape" fill="url(#lower-recess)" stroke="url(#lower-bevel)" stroke-width="3.3"/>
+      <g id="lower-vine" clip-path="url(#lower-inlay-clip)">
+        <path d="M273 746 C330 674 424 608 513 613 C563 616 610 629 659 621" fill="none" stroke="#372B24" stroke-width="3.1" opacity=".71"/>
+        <path d="M282 741 C355 688 441 666 534 656 C581 651 622 643 650 627" fill="none" stroke="#FFF0B8" stroke-width="1.7" opacity=".94"/>
+        <path d="M302 722 C349 683 410 647 470 638 C511 632 559 636 610 630" fill="none" stroke="#E7BF73" stroke-width="1.65"/>
+        <use href="#illumination-leaf" transform="translate(333 699) rotate(-38) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(354 684) rotate(-35) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(377 670) rotate(-31) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(401 658) rotate(-25) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(426 648) rotate(-21) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(451 641) rotate(-14) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(493 636) rotate(-4) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(519 634) rotate(0) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(545 635) rotate(1) scale(1.42)"/>
+        <use href="#illumination-leaf" transform="translate(570 635) rotate(-2) scale(1.42)"/>
+        <g id="lower-rosette" fill="url(#lower-flower-gold)" stroke="#A9793C" stroke-width=".38" transform="translate(475 637) scale(1.26)">
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(0)"/>
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(60)"/>
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(120)"/>
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(180)"/>
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(240)"/>
+          <ellipse cy="-5.2" rx="2.25" ry="3.2" transform="rotate(300)"/>
+          <circle r="2.4" fill="#FFF0AF"/>
+        </g>
+      </g>
+    </g>
+    <g id="dal-surface-finish" clip-path="url(#heh-dal-interior)">
+      <path id="heh-shoulder-light" d="M697 644 C740 619 778 593 819 573 C799 592 778 614 749 630 C729 641 713 644 697 644 Z" fill="url(#dal-shoulder-light)"/>
+      <path id="dal-shoulder-shadow" d="M618 656 C665 648 699 636 726 617 C751 597 763 574 768 549 C772 574 763 603 736 624 C707 647 672 656 618 660 Z" fill="url(#dal-contact-shadow)"/>
+      <path id="dal-raised-band" d="M755 477 C762 498 772 523 768 549 C764 574 751 598 726 619 C702 638 669 650 626 656 C598 660 576 660 553 661 C587 657 617 652 647 642 C684 630 716 611 735 587 C751 568 754 549 742 529 C738 523 735 518 733 513 C743 500 751 486 755 477 Z" fill="url(#dal-raised-face)"/>
+      <path id="dal-raised-highlight" d="M568 659 C633 652 701 628 734 588 C751 568 754 549 742 529 C738 523 735 518 733 513 C743 500 751 486 755 477" fill="none" stroke="#FFF1BA" stroke-width="1.85" opacity=".94"/>
+      <path id="dal-crossing-edge" d="M646 651 C677 645 707 631 726 618 C739 608 749 596 755 584" fill="none" stroke="#F6D58C" stroke-width="1.4" opacity=".82"/>
+    </g>
+  </g>
+</svg>

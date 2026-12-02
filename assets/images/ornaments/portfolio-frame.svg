@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 128">
+  <defs>
+    <path id="corner" d="M1 30V13Q1 1 13 1H35M5 26V14Q5 5 14 5H29M12 18l5-6 5 6-5 5z"/>
+  </defs>
+  <g fill="none" stroke="#b48745" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".62" stroke-width="1.1">
+      <use href="#corner"/>
+      <use href="#corner" transform="translate(304 0) scale(-1 1)"/>
+      <use href="#corner" transform="translate(0 128) scale(1 -1)"/>
+      <use href="#corner" transform="translate(304 128) scale(-1 -1)"/>
+    </g>
+    <path opacity=".3" d="M152 23L192 64L152 105L112 64Z M125 37H179V91H125Z"/>
+    <g stroke="#875a21" stroke-width="1.8">
+      <rect x="136" y="52" width="32" height="24" rx="4"/>
+      <circle cx="144" cy="59" r="2"/>
+      <path d="M136 70l8-7 7 6 6-5 11 8"/>
+    </g>
+  </g>
+</svg>

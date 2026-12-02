@@ -23,9 +23,13 @@
         <!-- Brand -->
         <div class="site-branding">
 
-            <?php if ( has_custom_logo() ) : ?>
-
-                <?php the_custom_logo(); ?>
+            <?php
+            $webhoda_logo = webhoda_get_brand_logo();
+            if ( $webhoda_logo ) :
+                ?>
+                <a class="webhoda-brand-link" href="<?php echo esc_url( home_url( '/' ) ); ?>">
+                    <?php echo $webhoda_logo; // Escaped by webhoda_get_brand_logo(). ?>
+                </a>
 
             <?php else : ?>
 
@@ -46,8 +50,15 @@
         </div>
 
 
+        <!-- Mobile navigation toggle: keyboard and screen-reader accessible -->
+        <button class="webhoda-menu-toggle" type="button" aria-expanded="false"
+            aria-controls="webhoda-primary-navigation" aria-label="باز کردن فهرست">
+            <span class="webhoda-menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+
         <!-- Main Navigation -->
         <nav
+            id="webhoda-primary-navigation"
             class="primary-navigation"
             aria-label="<?php echo esc_attr__('منوی اصلی', 'agency-theme'); ?>"
         >
@@ -117,7 +128,10 @@
                 class="header-cta"
                 href="<?php echo esc_url(home_url('/contact/')); ?>"
             >
-                شروع همکاری
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
+                    <path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14a2 2 0 0 1 2-2h2v7H5a2 2 0 0 1-2-2Zm18 0a2 2 0 0 0-2-2h-2v7h2a2 2 0 0 0 2-2Zm-2 5c0 2-2 3-5 3"/>
+                </svg>
+                <?php echo esc_html__( 'درخواست مشاوره', 'agency-theme' ); ?>
             </a>
 
         </nav>
