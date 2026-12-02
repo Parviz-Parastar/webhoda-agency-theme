@@ -163,3 +163,17 @@ The observed local Git state was:
 Complete the review of all six modified documentation files. After owner approval, the owner may commit and push the approved documentation changes through GitHub Desktop, keeping the untracked backup file excluded. Then re-fetch the canonical GitHub files and verify that the shared documentation matches the approved local version.
 
 Do not mark documentation reconciliation complete until this verification is performed.
+
+## 12. Historical logo registration (2026-12-01)
+
+- **Historical design (BRAND-006, superseded).** v4 was recorded as final on 2026-12-01. See BRAND-008 for the active decision. Source: `docs/branding/logo/WEBHODA-logo-final-candidate-v4.svg`.
+- **Verified in the local theme.** `assets/images/branding/webhoda-logo.svg` is a byte-identical copy. SHA-256 for both files: `779b4e0ba31e38fd361b8cff7821f7c34ff0517e39ffadc2431f59918a744014`. SVG structure, internal references and rendering were checked.
+- **Hero placement previously approved.** Use the full mark in the central architectural frame of the homepage Hero, separate from the background. Integration into the saved Gutenberg page is pending.
+- **Header presentation open.** Evaluate scale, readability, navigation fit and accessibility in the actual Header before deciding how it displays. Preserve the WordPress-native administrator control in TECH-006.
+- **Scope of verification.** This update covers local registration only. Header, Hero and CSS were left untouched. Live WordPress and responsive/accessibility tests remain pending.
+
+## 13. Official logo integration in LocalWP (2026-12-02)
+
+- **Approved decision (BRAND-008).** The sole official master is `assets/images/branding/master/webhoda-master-approved.png` from `WEBHODA-Logo-System-Phase1.zip`. SHA-256 matched the package: `6cd8e26bad0f2d2de3e3fa382b2a1df98df2b2a14b0c07839ebffdd739ca41ac`. All 17 packaged PNG/WebP assets match the archive byte for byte.
+- **Verified on `agency-dev.local`.** The approved dark-background WebP lockup (320/600 px) renders in the Header, Mobile Header and Footer. Chrome checks covered 375, 768 and 1366 px, RTL, image sizing and keyboard focus on the home link. The central Hero SVG and the rendered content and modification timestamp of Gutenberg page 14 were preserved. PHP syntax passed on PHP 8.2.29.
+- **WordPress controls.** Custom Logo support is active, with no attachment selected in the observed LocalWP site. The native Site Icon API serves the theme defaults and emitted one tag per icon size, plus the ICO and Apple Touch Icon. The 512 px URL was available via the API. The Site Icon attachment option is unset. Selecting an attachment in WordPress requires a separately authorized database change.

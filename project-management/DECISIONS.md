@@ -19,6 +19,10 @@ Only explicit owner-approved decisions belong in the approved register. Suggesti
 | BRAND-002 | Brand values include divine guidance, honest service, trustworthiness, justice, responsibility, and sustainable value creation. | APPROVED |
 | BRAND-003 | The visual identity combines Iranian-Islamic architecture and art with modern technology; it should remain authentic, refined, future-oriented, balanced, and readable. | APPROVED |
 | BRAND-004 | Public claims must remain truthful: do not promise guaranteed results or invent clients, statistics, testimonials, case studies, or execution history. Classify each service as Ready, Under Development, or Future Roadmap before presenting its readiness. | APPROVED |
+| BRAND-005 | The official Persian brand tagline is «مسیر هوشمندانه رشد کسب‌وکار». It supersedes the previous tagline «رشد دیجیتال، با هدایت الهی», which is no longer displayed. Owner approval: 2026-11-21. | APPROVED |
+| BRAND-006 | The owner approved v4 as the final WEBHODA logo design on 2026-12-01. The design source is `docs/branding/logo/WEBHODA-logo-final-candidate-v4.svg`. Its byte-identical theme asset is `assets/images/branding/webhoda-logo.svg`. The prior decision to use the full mark in the homepage Hero remains in effect. Header presentation is pending responsive and accessibility UI testing under TECH-006. | SUPERSEDED |
+| BRAND-007 | On 2026-12-01, the owner approved the original reference image from the latest WEBHODA logo design review as the new official logo, superseding BRAND-006. Preserve its geometry, lettering, colors, globe, orbit, guidance path, arrow, and composition without alteration. Earlier logo files were backed up outside the theme; the owner reports removing them from the theme and placing the new image in the logo folder. The final image filename and WordPress display remain unverified. The approved full-mark-in-Hero direction remains unchanged; header presentation still requires responsive and accessibility testing under TECH-006. | SUPERSEDED |
+| BRAND-008 | On 2026-12-02, the owner designated the Phase 1 `webhoda-master-approved.png` as the sole official master and approved all packaged PNG/WebP derivatives and Persian and Latin lockups. The approved horizontal logo is used in the Header, Mobile Header and Footer. Existing SVGs remain valid complementary artwork, and the approved central Hero SVG retains its current presentation. No new logo SVG is required. This supersedes BRAND-007. | APPROVED |
 | DESIGN-001 | The official palette is Navy `#111C32`, Ivory `#F4EBDD`, Gold `#C6A15B`, Turquoise `#176F70`, Burgundy `#8E493C`, and Charcoal `#29272A`. | APPROVED |
 | DESIGN-002 | The selected homepage Hero direction is Atrium Hero — Model 3, with a radial hall and arched entrances; the central architectural frame is retained. Text and CTA should remain separate HTML/SVG elements where practical. | APPROVED |
 | DESIGN-003 | The homepage information architecture contains Header, Hero, Services, Portfolio/Case Studies, Why WEBHODA, and final CTA/Footer. | APPROVED |
@@ -105,3 +109,32 @@ The following is transcribed from the owner-provided `template-parts/home/why-we
 
 ## Change control
 Never convert a proposal into an approved decision. When the owner approves a new decision, add it here with a stable ID, date/context if useful, and a concise statement. If a decision is superseded, retain its history and mark it SUPERSEDED rather than silently deleting it.
+
+## BRAND-007 — تأیید لوگوی نهایی WEBHODA
+
+**تاریخ:** 2026-12-01
+
+**وضعیت:** SUPERSEDED by BRAND-008
+
+لوگوی مرجع اولیه WEBHODA به‌عنوان لوگوی رسمی و نهایی برند تأیید شد.
+
+تمام نمونه‌های آزمایشی و بازطراحی‌های بعدی کنار گذاشته شدند.
+
+هندسه حروف، رنگ‌ها، کره جهانی، مدار طلایی، مسیر هدایت، پیکان و ترکیب‌بندی لوگوی منتخب باید بدون تغییر حفظ شوند.
+
+از ۱۱ فایل قبلی در `D:\WEBHODA-BACKUP\branding\old-logos` بکاپ تهیه شده و تطابق SHA256 در زمان تهیه بکاپ تأیید شده است. کاربر اعلام کرده فایل‌های قدیمی را از پوشه‌های قالب خارج کرده و تصویر جدید را در پوشه لوگو قرار داده است؛ وضعیت کنونی فایل‌ها هنوز مستقلاً بررسی نشده است.
+
+هرگونه تغییر در طرح تأییدشده نیازمند مجوز جدید کاربر است.
+
+**مسیر موردنظر برای مرجع جدید:** `docs/branding/logo/` — نام دقیق فایل تصویر جدید هنوز از محیط محلی تأیید نشده است.
+
+**وضعیت پیاده‌سازی در WordPress:** هنوز تأیید نشده است.
+
+## BRAND-008 — ثبت Master Logo رسمی WEBHODA
+
+**تاریخ تأیید مالک:** 2026-12-02
+
+- مرجع رسمی برند، فایل دست‌نخوردهٔ [webhoda-master-approved.png](../assets/images/branding/master/webhoda-master-approved.png) از بستهٔ `WEBHODA-Logo-System-Phase1.zip` است. SHA-256 آن `6cd8e26bad0f2d2de3e3fa382b2a1df98df2b2a14b0c07839ebffdd739ca41ac` است.
+- نسخه‌های PNG و WebP و ترکیب‌های نوشتاری «وب هُدیٰ» و `WEBHODA` داخل بسته مصوب‌اند. لوگوی افقی زمینهٔ تیره در هدر دسکتاپ، هدر موبایل و فوتر استفاده می‌شود.
+- SVGهای موجود دارایی گرافیکی مکمل‌اند. نشان SVG فعلی مرکز Hero با همان ظاهر، اندازه، جایگاه و شیوهٔ نمایش مصوب است. تولید SVG جدید برای لوگو در این مرحله ضروری نیست.
+- این تصمیم جایگزین BRAND-007 است. سوابق BRAND-006 و BRAND-007 حفظ شده‌اند.
