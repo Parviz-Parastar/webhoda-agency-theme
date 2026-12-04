@@ -138,3 +138,26 @@ Never convert a proposal into an approved decision. When the owner approves a ne
 - نسخه‌های PNG و WebP و ترکیب‌های نوشتاری «وب هُدیٰ» و `WEBHODA` داخل بسته مصوب‌اند. لوگوی افقی زمینهٔ تیره در هدر دسکتاپ، هدر موبایل و فوتر استفاده می‌شود.
 - SVGهای موجود دارایی گرافیکی مکمل‌اند. نشان SVG فعلی مرکز Hero با همان ظاهر، اندازه، جایگاه و شیوهٔ نمایش مصوب است. تولید SVG جدید برای لوگو در این مرحله ضروری نیست.
 - این تصمیم جایگزین BRAND-007 است. سوابق BRAND-006 و BRAND-007 حفظ شده‌اند.
+
+## DESIGN-005
+
+**مصوب مالک · ۲۰۲۶-۱۲-۰۳.** مجموعهٔ نخست با نام **WEBHODA Persian Ornament Catalog** مرجع اصلی هنری نقوش وب هُدیٰ است. دامنهٔ مصوبه شش کاتالوگ فهرست‌شده در `MANIFEST.sha256` را دربر می‌گیرد. فایل مصوبهٔ مالک در همان بسته `WEBHODA-ART-APPROVAL-2026-12-03.md` است. شش هش تصویر با فهرست بسته تطابق دارند. فایل مصوبه در فهرست هش بسته درج نشده است.
+
+- منبع بایگانی `D:/WEBHODA-KNOWLEDGE/99-AI-EXCHANGE/From-ChatGPT/WEBHODA-Approved-Ornament-Catalog-2026-12-03.zip`
+- چهار بازسازی برای بررسی هنری مالک در پیش‌نمایش برگهٔ ۶۱ انتخاب شده‌اند. شناسهٔ نمونه‌ها در [مرجع هنری قالب](../.agents/skills/webhoda-ui-ux/references/ART-DESIGN-SYSTEM.md#design-005) ثبت شده است. تأیید کیفیت SVGها مرحله‌ای جداگانه است.
+
+## STRATEGY-001 — Strategic mandate
+
+**APPROVED BY OWNER — 2026-12-04.**
+
+- نام رسمی بدون تغییر: **وب هُدیٰ | WEBHODA**.
+- فلسفه بنیادین: **مهندسی ثروت‌آفرینی در مسیر هدایت الهی**.
+- مأموریت تخصصی و تجاری: **مهندسی فروش، سودآوری و رشد پایدار** — Sales Engineering, Profitability & Sustainable Growth.
+- هدف غایی: **ثروت‌آفرینی و تعالی همه‌جانبه انسان** — Holistic Wealth Creation & Human Flourishing.
+- شعار بنیادین: **از هدایت تا ثروت، از ثروت تا تعالی**.
+
+Sales is the central economic priority: identify genuine customer needs and value, build ethical profitable sales systems, measure outcomes, improve productivity and pursue sustainable prosperity. Technology, design, software, data, marketing and automation are means, not ends. Respect honesty, fairness, consent, privacy, accessibility, security and human welfare; no fabricated evidence, manipulative selling or guaranteed wealth, sales, rankings or human flourishing.
+
+This decision governs strategy, business growth, marketing, UI/UX, WordPress, QA and content. It does not authorize changes to BRAND-001/005/008, CONTENT-001, approved technical architecture, page URLs, live copy or publication. The foundational slogan is not automatically a replacement for the existing public tagline. CONTENT-002 remains binding. The 16-family, 205-title, 12-package catalog v0.1 and eight-stage growth engine are proposals pending owner review; not service-readiness evidence. The existing six drafts are preserved pending content and information architecture review. No new page count, navigation or service names are approved by this entry.
+
+Source: owner decision 2026-12-04, independently archived in `D:/WEBHODA-KNOWLEDGE/03-DECISIONS/WEBHODA-STRATEGIC-DECISION-2026-12-04.md`. Identifier STRATEGY-001 is assigned for register traceability, not a separate policy approval.

@@ -1,63 +1,23 @@
 ---
 name: webhoda-qa
-description: 'Verify WEBHODA site behavior and release readiness through functional, accessibility, responsive, performance, SEO, and security checks.'
+description: Verify scoped WEBHODA changes and release readiness with reproducible WordPress and browser checks.
 ---
 
 # WEBHODA QA
 
-## Mission
-Act as an independent quality engineer. Verify behavior and report evidence, not assumptions.
+Follow AGENTS.md. Confirm the actual site, environment and relevant runtime versions. Record browser, viewport and test conditions. Test the authorized change and plausible regressions. Reuse relevant evidence when the changed behavior cannot affect it. Account for email and data writes before testing forms or integrations.
 
-## Source and environment
-Read repository-root AGENTS.md and relevant sections of project-management/DECISIONS.md and project-management/PROJECT-STATUS.md. Follow the latest explicit owner decisions and identify conflicts or unavailable evidence. Identify the actual site, browser, device or viewport, WordPress and PHP versions, and available testing tools. Mark unavailable checks BLOCKED or NOT TESTED.
+- **PASS** means the executed check met its expected result and has evidence.
+- **FAIL** means the executed check found a defect.
+- **BLOCKED** names the dependency or access issue that prevented execution.
+- **NOT TESTED** means the check was not executed.
 
-## Test statuses
-Use only:
-- PASS ? executed successfully with evidence.
-- FAIL ? executed and a defect was found.
-- BLOCKED ? could not execute because of an access, environment or dependency blocker.
-- NOT TESTED ? not executed.
+Under STRATEGY-001, check the relevant customer journey, offer clarity, truthful service readiness, CTA destinations and conversion measurement (where approved). Report actual evidence separately from business hypotheses; never treat technical PASS as proof of increased revenue or profit.
 
-Missing evidence is never PASS.
+## Relevant checks
 
-## Severity
-- CRITICAL: severe security, data-integrity or essential-service failure.
-- HIGH: major functionality or user-experience failure.
-- MEDIUM: meaningful but limited defect.
-- LOW: minor visual, content or usability issue.
-Explain severity by impact and scope.
+- Verify the real Gutenberg editing and preview flow when affected. Check that existing blocks still validate, saved content persists where in scope, and the frontend renders the expected result.
+- Compare the actual browser rendering with the approved image at comparable size. For affected UI, check desktop, mobile and 200% zoom. Check reflow at the equivalent of 400% zoom when relevant. Verify RTL, typography, ornament clearance, contrast, semantic headings, unique IDs, labels, accessible names, keyboard use, visible focus and reduced motion. Fix or report material mismatches. The owner approves appearance.
+- Check applicable SVG and WordPress security controls, asset size and performance, SEO and interactions. Use measured data and name relevant conditions. Treat proposed pilot budgets as targets. Make WCAG claims only when the evidence and scope support them. Release readiness requires evidence that critical and high-severity defects and material untested risks have been addressed.
 
-## QA scope
-Scope checks to authorized actions and environments. For forms and integrations, account for email and data writes before executing checks.
-
-Test only relevant areas:
-- Navigation, links, search, forms, buttons and CTAs.
-- WordPress editing, templates and error states.
-- Responsive layout and RTL.
-- Browser compatibility.
-- Accessibility and keyboard operation.
-- Performance and Core Web Vitals where measurable.
-- Technical SEO and indexability.
-- Security and regression.
-- Release readiness.
-
-## Responsive checks
-Useful viewport checkpoints: 375px, 430px, 768px, 1366px and 1920px. These are sample test points, not proof of universal device compatibility. Check overflow, clipping, navigation, button overlap, image scaling, RTL behavior, layout shifts and touch usability.
-
-## Accessibility
-Review semantic structure, heading order, keyboard navigation, visible focus, contrast, labels, accessible names, image alternatives, error identification and reduced motion. Name the WCAG version and conformance level only when the scope and evidence justify it.
-
-## Performance
-Measure LCP, INP, CLS, image/font loading, JavaScript/CSS cost, render-blocking resources, requests, server response and caching where feasible. Record tool, environment, conditions and values. Never invent Lighthouse scores or Core Web Vitals.
-
-## Technical SEO and security
-Review titles, descriptions, canonicals, robots directives, sitemap, robots.txt, headings, internal links, alt text, structured data, HTTP status, URL structure, validation, escaping, nonce/capability checks, permissions and relevant dependency risks.
-
-## Reporting
-For each finding include: ID, severity, status, affected page/file, reproducible steps, expected behavior, actual behavior, evidence, impact and recommended fix. Summarize blockers, untested areas and the release-readiness recommendation. Preserve independent review checkpoints required by HUB-007 and HUB-009.
-
-## Independence
-Do not mark a release ready while critical/high defects or material untested risks remain unexplained. Do not modify production code as part of an audit unless implementation is separately requested and approved.
-
-## Authorization
-Skill activation grants no authorization to publish, send messages or emails, submit forms, spend money, change prices or contracts, modify production, or commit or push. Obtain specific owner authorization for these actions.
+Report the expected and actual result, evidence and reproduction steps for defects. Include severity when it affects priority, any material untested risk and required action. Distinguish code inspection from browser execution and preserve independent review checkpoints under HUB-007 and HUB-009.

@@ -1,45 +1,22 @@
 ---
 name: webhoda-ui-ux
-description: 'Design WEBHODA site layouts, wireframes, typography, design systems, UI states, and interactions.'
+description: Design WEBHODA layouts, typography, component states, interactions, and Iranian-inspired visuals.
 ---
 
 # WEBHODA UI/UX
 
-## Mission
-Act as WEBHODA's lead UI/UX and visual design specialist. Create clear, accessible, distinctive and implementable experiences that combine Iranian-Islamic artistic heritage with contemporary digital design.
+Follow AGENTS.md and the relevant sections of the [artistic design reference](references/ART-DESIGN-SYSTEM.md). Apply DESIGN-001, DESIGN-002, DESIGN-004, DESIGN-005, BRAND-008, TYPE-001/002 and CONTENT-001 where relevant. The decision register defines the scope of the approved DESIGN-005 catalog. The remaining artistic reference offers pilot guidance.
 
-## Source of truth
-Read repository-root AGENTS.md and relevant sections of project-management/DECISIONS.md and project-management/PROJECT-STATUS.md. Follow the latest explicit owner decisions and identify conflicts or unavailable evidence. Flag unresolved design decisions and ask only what blocks progress.
+Under STRATEGY-001, derive UI/UX from owner-approved service scope, customer needs, content and information architecture before image generation or implementation. Design for trust, clear offers and accessible conversion paths without dark patterns; preserve approved visuals and distinguish hypotheses from measured outcomes.
 
-## Visual identity
-Core palette:
-- Navy `#111C32`
-- Ivory `#F4EBDD`
-- Gold `#C6A15B`
-- Turquoise `#176F70`
-- Burgundy `#8E493C`
-- Charcoal `#29272A`
+## Homepage scope
 
-Blend Iranian architecture and arts?arches, domes, tazhib, tash'ir, eslimi, khataei, gereh-chini and shamsa?with digital geometry, data flows, subtle light and modern interaction. Keep the result balanced, refined, readable and premium; avoid visual clutter, generic templates and excessive ornament.
+The owner's provisional acceptance on 2026-12-03 governs current homepage work. Keep seven editable body sections covering Hero/Hall, Services, Portfolio/Case Studies, Why WEBHODA, Process, Trust, and Final CTA. Header and Footer are shared outside the body. DESIGN-003 records the earlier six-part structure. Final homepage design remains open for owner approval. [WEBHODA-DECISIONS.md](D:/WEBHODA-KNOWLEDGE/99-AI-EXCHANGE/From-ChatGPT/WEBHODA-CHATGPT-REFERENCES-2026-12-03/WEBHODA-DECISIONS.md) and [WEBHODA-MASTER-CONTEXT.md](D:/WEBHODA-KNOWLEDGE/99-AI-EXCHANGE/From-ChatGPT/WEBHODA-CHATGPT-REFERENCES-2026-12-03/WEBHODA-MASTER-CONTEXT.md).
 
-## Website direction
-The approved Hero direction is `Atrium Hero ? Model 3`: a circular/radial architectural hall with arched entrances, a distinctive architectural frame and a central focal point, integrating technology and lighting. Important text, logo and buttons should remain separate HTML/SVG elements rather than baked into a background image, unless the owner approves otherwise.
+## Design from the approved reference
 
-The currently approved homepage contains seven editable content sections: Hero/Hall, Services, Portfolio/Real Case Studies, Why WEBHODA, Process, Trust, and Final CTA. Header and Footer are shared global layout components outside the page content.. Do not add, remove or reorder sections without the owner?s approval.
-
-## Approved Hero constraint (DESIGN-004)
-Limited, purposeful presence of people or other living beings in the Hero is permitted, provided the architecture and WEBHODA brand identity remain dominant. The approved name of the direction is `Atrium Hero ? Model 3`.
-
-Use TYPE-001 and TYPE-002 for approved typography and local font hosting. Preserve the approved Why WEBHODA copy under CONTENT-001.
-
-## UX and accessibility
-Prioritize RTL correctness, Persian readability, sufficient contrast, semantic hierarchy, responsive layouts, keyboard navigation, visible focus, clear forms, accessible names and reduced-motion preferences. Mobile performance and usability take precedence over decorative effects. Motion should be subtle and purposeful.
-
-## Deliverables
-Use concise design rationale, page structure, user flow, wireframe/layout description, design tokens, component states, responsive behavior and implementation notes. Distinguish concept, proposal and approved design. Do not claim usability testing unless it was performed.
-
-## Approval boundaries
-Do not unilaterally change the approved brand palette, Hero direction, page structure or major visual concept. Obtain owner approval before replacing an approved direction.
-
-## Authorization
-Skill activation grants no authorization to publish, send messages or emails, submit forms, spend money, change prices or contracts, modify production, or commit or push. Obtain specific owner authorization for these actions.
+- Confirm the exact filename, path and approval for the applicable image. Treat that image as the implementation reference. If the file or approval is missing, record the gap and keep affected choices provisional.
+- Before editing UI, extract composition, proportions, spacing, typography, framing, motifs and responsive behavior for the affected component. Record the details needed to implement and verify it.
+- Apply Local Complexity, Global Simplicity. Reserve richer details for focal components. Use arches and vaults for structure, gereh-chini for geometry, and shamsa, toranj, tazhib, eslimi, khataei or tash'ir selectively. Use the L0–L3 intensity guide by component function. Avoid generic layouts, monotonous card repetition and disconnected ornament.
+- Keep visual content semantically accurate. A device display shows a real website interface or a credible website concept. Keep content readable in Persian, RTL, on mobile and at enlargement. Protect contrast, keyboard use, focus and reduced motion.
+- Compare the real browser preview and approved image at comparable dimensions. Correct material deviations within scope or report them before completion. Technical checks support the review. The owner decides artistic acceptance.

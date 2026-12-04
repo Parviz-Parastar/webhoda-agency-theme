@@ -1,5 +1,13 @@
 # WEBHODA — Shared Project Status
 
+## Current strategic checkpoint — 2026-12-04
+
+The owner's STRATEGY-001 in [DECISIONS.md](DECISIONS.md) governs current work. WEBHODA remains the approved name. The mission is profitable sales, sustainable growth and holistic human flourishing. The independent strategic decision, proposed service catalog v0.1 and checkpoint were verified in the Obsidian import and audit. The catalog (16 families, 205 titles, 12 packages, eight-stage engine) remains proposed; CONTENT-002 governs readiness.
+
+**Reported, not independently runtime-tested here:** Drafts 61–66 remain unpublished; Draft 61 received Polish-V2 and a CSS-only artistic refinement. Codex reported 173 valid Gutenberg blocks and responsive/browser checks including 200%/400% zoom; final visual acceptance and a submenu with published children remain open. Preserve previous work. No public publication or Git operation is authorized here. Home's provisional seven-body-section acceptance of 2026-12-03 takes precedence over the earlier six-part historical DESIGN-003 for current work; final approval remains open.
+
+**Next:** refine the catalog and assess real readiness; prepare Master Content Strategy and Website Information Architecture; map existing service pages, obtain owner approval, then design and implement scoped changes. No general redesign now. Historical evidence below retains its original dates and limitations.
+
 **Last repository verification:** 2026-11-17  
 **Repository:** Parviz-Parastar/webhoda-agency-theme  
 **Branch:** main  
@@ -177,3 +185,17 @@ Do not mark documentation reconciliation complete until this verification is per
 - **Approved decision (BRAND-008).** The sole official master is `assets/images/branding/master/webhoda-master-approved.png` from `WEBHODA-Logo-System-Phase1.zip`. SHA-256 matched the package: `6cd8e26bad0f2d2de3e3fa382b2a1df98df2b2a14b0c07839ebffdd739ca41ac`. All 17 packaged PNG/WebP assets match the archive byte for byte.
 - **Verified on `agency-dev.local`.** The approved dark-background WebP lockup (320/600 px) renders in the Header, Mobile Header and Footer. Chrome checks covered 375, 768 and 1366 px, RTL, image sizing and keyboard focus on the home link. The central Hero SVG and the rendered content and modification timestamp of Gutenberg page 14 were preserved. PHP syntax passed on PHP 8.2.29.
 - **WordPress controls.** Custom Logo support is active, with no attachment selected in the observed LocalWP site. The native Site Icon API serves the theme defaults and emitted one tag per icon size, plus the ICO and Apple Touch Icon. The 512 px URL was available via the API. The Site Icon attachment option is unset. Selecting an attachment in WordPress requires a separately authorized database change.
+
+## 14. Ornament pilot and artistic approval (2026-12-03)
+
+- **Approved.** [DESIGN-005](DECISIONS.md#design-005) records the owner's approval of the six-catalog visual reference. All six image hashes match the package manifest.
+- **Prior acceptance, owner-reported.** Site, page and block settings, inheritance, saving, reset and responsive behavior were accepted. Draft 61 was restored and the pilot was off. Entering ۴۶ digit by digit in an empty size control was the remaining reported defect.
+- **Implemented locally.** The shared numeric control retains partial input and normalizes Persian and Latin digits. Four local SVGs were registered for the existing Draft 61 preview. The pilot review and regression results are tracked separately below.
+
+### Acceptance and final verification
+
+- **Numeric regression — PASS in Chrome on LocalWP.** The original native number field stored the intermediate Latin `4` and dropped Persian digit entry in this browser. The replacement kept incomplete input local, accepted digit-by-digit and single-step Persian and Latin input, enforced the motif's 12–72 px bounds in the UI, and stored 46 across a Settings save/reload. Reset removed the override and restored inheritance. The PHP integer-validation checks passed.
+- **Preview — PASS in Chrome.** All four motifs rendered on the real Draft 61 at 320, 375, 768, 1366 and 1440 px. The page stayed RTL with no horizontal overflow. Keyboard focus was visible on three service-content links. All four SVGs passed a local XML and reference allowlist check. The public Home and Services requests and the Draft preview omitted the ornament editor script.
+- **Performance — measured on LocalWP.** For 12 paired `do_blocks()` runs with the Draft 61 preview context and warmup excluded, the medians were 10.54 ms off and 12.80 ms on. Six paired browser navigations gave median TTFB of 124.45 ms off and 128.35 ms on. One desktop load requested 22 distinct URLs with the pilot off and 25 with it on, including four new SVGs totaling 8,437 bytes uncompressed.
+- **Final state.** Draft 61 matched its original post and metadata fingerprint. The pilot was read back as off. A concurrent change to the global CTA setting was retained when switching the pilot off. The final composite-fingerprint assertion detected concurrent metadata changes on pages 14 and 63. Both had fresh editor locks, no test wrote to either page, and no post was published by this work.
+- **Art review pending.** The reference comparison, original-size component crops and live screenshots are in the LocalWP site's private `backups/WEBHODA-ornament-pilot-2026-12-03/preview` folder. The micro-geometric tile arrangement and central heading knot are approximations of the catalog raster.
