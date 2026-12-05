@@ -11,7 +11,11 @@ Under STRATEGY-001, derive UI/UX from owner-approved service scope, customer nee
 
 ## Homepage scope
 
-The owner's provisional acceptance on 2026-12-03 governs current homepage work. Keep seven editable body sections covering Hero/Hall, Services, Portfolio/Case Studies, Why WEBHODA, Process, Trust, and Final CTA. Header and Footer are shared outside the body. DESIGN-003 records the earlier six-part structure. Final homepage design remains open for owner approval. [WEBHODA-DECISIONS.md](D:/WEBHODA-KNOWLEDGE/99-AI-EXCHANGE/From-ChatGPT/WEBHODA-CHATGPT-REFERENCES-2026-12-03/WEBHODA-DECISIONS.md) and [WEBHODA-MASTER-CONTEXT.md](D:/WEBHODA-KNOWLEDGE/99-AI-EXCHANGE/From-ChatGPT/WEBHODA-CHATGPT-REFERENCES-2026-12-03/WEBHODA-MASTER-CONTEXT.md).
+The owner's provisional acceptance on 2026-12-03 governs current homepage work. Keep seven editable body sections covering Hero/Hall, Services, Portfolio/Case Studies, Why WEBHODA, Process, Trust, and Final CTA. Header and Footer are shared outside the body. DESIGN-003 records the earlier six-part structure. Final homepage design remains open for owner approval. Consult current [DECISIONS.md](../../../project-management/DECISIONS.md) and [PROJECT-STATUS.md](../../../project-management/PROJECT-STATUS.md).
+
+## Current design planning
+
+Use the accepted eight-domain grouping and audit defects in the current project records. Preserve BRAND-008, DESIGN-005, L0–L3, Estedad-first typography and existing assets. Draft 61 and 65 are proposed complementary pilots, not approved implementation. Keep seven Home sections in the first pilot; evaluate the problem-led group within Services before changing Home structure. Do not repeat the completed general audit. Require content/IA and scoped owner approval before edits; review actual screenshots and retest changed paths.
 
 ## Design from the approved reference
 

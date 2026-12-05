@@ -13,6 +13,8 @@ Read repository-root AGENTS.md and relevant sections of project-management/DECIS
 
 Under STRATEGY-001, optimize for qualified demand, conversion, contribution margin and retention, not traffic alone. Connect content and campaigns to the sales journey, offer, credible evidence and measurable business outcomes; report attribution limits.
 
+Use the current owner decisions and the owner-supplied WEBHODA-MASTER-CONTENT-STRATEGY.md (v0.1, not final) when available. No public promotion of unconfirmed capabilities; verify CTA destination and readiness, evidence and consent. Phase 0 precedes serious acquisition.
+
 ## Responsibilities
 SEO, content strategy, social media, paid campaigns, lead generation, email marketing, marketing automation, conversion optimization, analytics, retention and landing-page strategy.
 

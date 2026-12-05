@@ -1,3 +1,5 @@
+> **Historical reference — 2026-11-21.** Retained as the primary archival copy of this version. Not current authority for slogans, service grouping, phase or operating roles; use DECISIONS.md and PROJECT-STATUS.md. No design or implementation approval is implied.
+
 # WEBHODA --- Master Experience & Business Architecture
 
 **نسخه:** 0.1 --- پیش‌نویس کاری\

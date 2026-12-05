@@ -1,5 +1,24 @@
 # WEBHODA — Active Task Register
 
+## Current task register — 2026-12-05
+
+| Task | Status / next action |
+|---|---|
+| Architecture grouping | OWNER APPROVED; detailed content and readiness not approved |
+| Focused UI/UX audit | DONE per Codex report; do not repeat general audit |
+| Governance/skills delta | Prepared from owner-approved documentation scope; verify local diff before acceptance |
+| CONTENT-002 practical readiness | OPEN; P03/P04/P06 candidates only |
+| Content strategy and IA | OPEN; approve page briefs, menu, destination, slogan placement and content |
+| Verified UI/UX fixes | PROPOSED; await scoped owner implementation approval; see status for defects |
+| Design system pilot 61/65 | PROPOSED; owner visual approval required |
+| Contact processing / public child submenu / live Gutenberg | OPEN; test only under approved scope; published-child scenario blocked until authorized |
+| Final QA and release | OPEN; no publication without owner approval |
+| P-A / P-B / P-C | ROADMAP; Phase 0 precedes serious acquisition and commercial activation of P-A |
+
+## Historical task register — retained for traceability
+
+Old task statuses below describe their original checkpoint and must not trigger repeated reconciliation or implementation. Consult current status first.
+
 | ID | Task | Owner | Status | Acceptance evidence / next step |
 |---|---|---|---|---|
 | HUB-T01 | Create the shared project hub in the existing GitHub repository. | ChatGPT | DONE | Hub files exist on main and were re-fetched; this reconciliation is being prepared on a review branch. |

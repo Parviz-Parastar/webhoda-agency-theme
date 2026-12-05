@@ -1,3 +1,5 @@
+> **Historical duplicate — do not maintain as a parallel active reference.** Primary archival copy: `../project-management/WEBHODA-MASTER-EXPERIENCE-BUSINESS-ARCHITECTURE-v0.1.md`. The current authority is the project-management decision/status register. Original content preserved below.
+
 # WEBHODA --- Master Experience & Business Architecture
 
 **نسخه:** 0.1 --- پیش‌نویس کاری\

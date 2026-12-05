@@ -1,5 +1,19 @@
 # WEBHODA — Project Roadmap
 
+## Current roadmap — Phase 0 (2026-12-05)
+
+1. Service architecture: approved grouping; preserve six drafts and map two proposed pages.
+2. CONTENT-002 readiness: preliminary assessment done; practical evidence and owner confirmation outstanding.
+3. Master content strategy and information architecture: finalize messaging, navigation, page briefs, readiness-aware CTA and approved content.
+4. Refine existing artistic design system and approved reference assets; propose shared 61/65 pilot and limited verified-defect fixes; obtain owner approval before implementation.
+5. Implement scoped changes in LocalWP using Classic PHP, Gutenberg, existing CSS/SVG; reuse patterns, templates and components; no new dependencies without approval.
+6. SEO, contact/conversion infrastructure, accessibility, performance, security and live editor QA; release only after owner acceptance.
+7. After Phase 0, prepare authorized commercial activation of P-A WEBHODA Sales System; P-B and P-C remain separate future pilots. Market research and noncommercial preparation may run in parallel.
+
+See [PROJECT-STATUS.md](PROJECT-STATUS.md) and [TASKS.md](TASKS.md) for evidence and tasks. Do not restart completed foundation work.
+
+## Historical roadmap — retained, not the active phase plan
+
 **Purpose:** phase planning only. Actual completion and evidence are recorded in PROJECT-STATUS.md and TASKS.md. A checked item must never be inferred from a plan.
 
 ## Phase 0 — Project governance

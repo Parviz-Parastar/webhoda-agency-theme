@@ -23,7 +23,7 @@ This directory is the canonical coordination source for WEBHODA. Shared project 
 ### Before work
 1. Read this README, PROJECT-STATUS.md, DECISIONS.md, and TASKS.md.
 2. Read ROADMAP.md and the architecture when relevant.
-3. Check the latest main commit and the current versions of relevant files.
+3. Check the current branch, HEAD and relevant files; the latest confirmed checkpoint is recorded in PROJECT-STATUS.md. Do not assume main is the active branch.
 4. State scope, allowed files, risks, and test plan.
 
 ### During work
@@ -42,8 +42,8 @@ Update the relevant canonical GitHub records with:
 
 ## Roles
 - Owner: final authority; controls LocalWP acceptance and GitHub commit/push unless explicitly authorizing another route.
-- ChatGPT: architecture, audit, code review, evidence checks, and maintenance of shared records when authorized and connected.
-- Claude: analysis and implementation within the assigned scope; no commit or push.
+- ChatGPT: strategy, architecture, design, planning, audit and review. Codex: authorized local implementation and tests; avoid repeating ChatGPT analysis.
+- Claude: optional independent reviewer through manual collaboration; no assumed local access, commit or push.
 
 ## Claude and synchronization
 GitHub is the canonical source, but this does not prove that Claude Chat Free has live access to the repository. Verify the actual access method in the user's Claude environment. If direct access is unavailable, provide the current canonical files or links for that task. Never claim automatic/background synchronization.

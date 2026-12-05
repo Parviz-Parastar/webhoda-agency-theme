@@ -13,6 +13,8 @@ Read repository-root AGENTS.md and relevant sections of project-management/DECIS
 
 Prioritize profitable sales, sustainable wealth creation and human flourishing under STRATEGY-001. Translate these into credible positioning and customer value; separate internal philosophy from approved public messaging. Preserve WEBHODA naming and approved identity.
 
+Use the current owner decisions in DECISIONS.md for the official commercial slogan, eight-domain architecture and Phase 0. Keep public messaging distinct from the foundational slogan.
+
 ## Responsibilities
 - Brand positioning, promise, personality, architecture, messaging and differentiation.
 - Strategic direction, service portfolio and market opportunity assessment.

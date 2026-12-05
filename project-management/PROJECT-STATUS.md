@@ -1,5 +1,18 @@
 # WEBHODA — Shared Project Status
 
+## Current status — 2026-12-05
+
+- Last reported/confirmed checkpoint `af176070f50bd0cdcd6c8623416f01a2d2857345`, branch `docs/reconcile-single-source-of-truth`. HEAD/origin agreement was previously reported; recheck live Git when relevant. Codex audit reported 4 modified and 17 untracked technical files; preserve their actual contents. This document update is not a new runtime or remote verification.
+- Owner-approved service grouping and public mission: see [DECISIONS.md](DECISIONS.md#current-owner-decisions--2026-12-05-superseding-conflicting-historical-scope). Phase 0 active. Preliminary readiness assessment completed in ChatGPT; zero services confirmed Ready by that assessment. P03/P04/P06 are proposed candidates only. Content strategy v0.1 and information architecture remain pending final approval. Home ID14, Services ID17 and unpublished drafts 61–66 preserved. Two additional domains require later page-creation approval.
+- Focused UI/UX audit 2026-12-05 (Codex report, not independently rerun): LocalWP WordPress 7.1.5, PHP 8.2.29, Chrome 158; BRAND-008 master hash and all 13 Why copy fragments matched. All six authenticated previews worked; anonymous previews returned 404; PHP lint passed for 17 files. Keyboard, 320/375/768 menu behavior, Home zoom 200/400%, reduced motion and temporary submenu fixture passed. Actual published-child submenu BLOCKED; live Gutenberg save/validation, form submit/email, screen reader, other browsers and field performance NOT TESTED. Draft 61 prior 173-block report is historical, not a new live save test.
+- Verified audit defects: Contact/404 hover text contrast 2.43:1, Search/404 body text up to 4.21:1, Contact form inside code/monospace and 1.45:1 field boundary; Services CTA self-reference and H1-to-H3 jump; About/Portfolio empty, search returns test posts, old site title and footer slogan. Screenshots: `D:/WEBHODA/backups/ui-ux-redesign-audit/2026-12-05-004cf557/`. ChatGPT reviewed four supplied public-page screenshots; 61/65 visuals still pending owner review. No general audit repetition required.
+- Proposed (not implementation approval): limited verified-defect corrections; shared design-system pilot 61/65; retain L0–L3 art hierarchy and DESIGN-005; test a compact problem-led group within Services before adding a Home section. Content/IA approval before visual changes. Contact stored block and processing review require explicit scope; no public claims, publication or Git mutation authorized.
+- Next: review this documentation delta; then approve content/IA and scoped implementation. Reuse audit evidence; retest affected paths only. No technical change or runtime test is implied by this record.
+
+## Historical records — retained for traceability, not current instructions
+
+The following records preserve earlier dates, branch snapshots, proposals and evidence. Where they conflict with the current section or latest owner decision, the current section controls.
+
 ## Current strategic checkpoint — 2026-12-04
 
 The owner's STRATEGY-001 in [DECISIONS.md](DECISIONS.md) governs current work. WEBHODA remains the approved name. The mission is profitable sales, sustainable growth and holistic human flourishing. The independent strategic decision, proposed service catalog v0.1 and checkpoint were verified in the Obsidian import and audit. The catalog (16 families, 205 titles, 12 packages, eight-stage engine) remains proposed; CONTENT-002 governs readiness.

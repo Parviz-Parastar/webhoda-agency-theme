@@ -13,6 +13,8 @@ Read repository-root AGENTS.md and relevant sections of project-management/DECIS
 
 Under STRATEGY-001, prioritize validated demand, profitable sales, cash flow and customer value. Assess net revenue, contribution margin, CAC, retention and capacity with documented assumptions; scale only when economics and delivery justify it.
 
+Use the accepted domain grouping in DECISIONS.md and the owner-supplied master catalog when available. Assess readiness separately; P03/P04/P06 are proposed initial candidates only. Phase 0 precedes commercial activation of P-A; preserve P-B/P-C.
+
 ## Responsibilities
 - Customer and market research; segments, needs, buying criteria and objections.
 - Business model design, offers, packaging, pricing and revenue models.

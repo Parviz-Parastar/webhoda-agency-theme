@@ -1,5 +1,27 @@
 # WEBHODA — Decision Register
 
+## Current owner decisions — 2026-12-05 (superseding conflicting historical scope)
+
+- Official name: **وب هُدیٰ | WEBHODA**. Public commercial slogan and mission: **مهندسی فروش، سودآوری و رشد پایدار** — Sales Engineering, Profitability & Sustainable Growth. This supersedes BRAND-005 for public messaging; no site text change is authorized by this documentation update.
+- Philosophy: **مهندسی ثروت‌آفرینی در مسیر هدایت الهی**. Ultimate goal: **ثروت‌آفرینی و تعالی همه‌جانبه انسان**. Foundational slogan: **از هدایت تا ثروت، از ثروت تا تعالی**. STRATEGY-001, BRAND-001/008, CONTENT-001/002 and approved technical decisions remain binding.
+- The owner accepted the refined eight-domain service architecture in ChatGPT. Retain the 16 families, 205 reference entries and 12 commercial packages; D16 is supporting/future capability. The approved grouping is not proof of readiness, not permission to change titles/slugs/menu/pages, and not approval of every proposed commercial package or detailed content.
+
+| Domain (approved architecture, not readiness) | Families | Existing draft / plan |
+|---|---|---|
+| مهندسی فروش و مدیریت ارتباط با مشتری | D01, D05 | 65 |
+| استراتژی، سودآوری و توسعه کسب‌وکار | D02, D06, D13 | New page proposed |
+| دیجیتال مارکتینگ، تبلیغات و تولید محتوا | D04, D10, D11 | 63 |
+| تجارت الکترونیک و مدیریت فروشگاه | D03 | New page proposed |
+| طراحی و توسعه وب و تجربه دیجیتال | D07, D08, D15 | 61 |
+| سئو و رشد ارگانیک | D09 | 62 |
+| برندینگ، هویت و ارتباطات تجاری | D12 | 64 |
+| هوش مصنوعی، فناوری و اتوماسیون | D14 | 66 |
+
+- Phase 0 is Digital Foundation & Website Engineering; website is still local and unfinished. Complete readiness assessment, content strategy, information architecture and page content before approved visual/technical implementation, SEO/conversion setup, QA and owner-approved launch. Phase 0 precedes serious acquisition and commercial activation of P-A. Research and low-cost sales-process preparation may proceed in parallel; P-B (real merchant) and P-C (manufacturer/B2B) remain in the roadmap, not active contracts.
+- Operating roles: owner decides and authorizes Git/publication; ChatGPT plans architecture, strategy, design and reviews; Codex executes explicitly authorized local work and tests; Claude is optional independent manual reviewer, not default implementation agent. This supersedes conflicting implementation responsibilities in HUB-006/008/009 without removing their approval/safety rules.
+- No redesign, new page, stored content change, dependency, publication, commit or push is authorized by this record. Detailed visual plans and the 61/65 shared-design pilot remain proposals. The seven-section Home remains provisionally accepted; final visual acceptance is open.
+- Detailed catalog and content strategy: consult the current owner-supplied `WEBHODA-MASTER-SERVICE-CATALOG-v0.1.md` and `WEBHODA-MASTER-CONTENT-STRATEGY.md` when available in the project references/Vault. Their local paths and parity must be verified before relying on them. Do not create duplicate master documents.
+
 Only explicit owner-approved decisions belong in the approved register. Suggestions and unresolved questions must remain outside it.
 
 ## Approved project and collaboration decisions
@@ -19,7 +41,7 @@ Only explicit owner-approved decisions belong in the approved register. Suggesti
 | BRAND-002 | Brand values include divine guidance, honest service, trustworthiness, justice, responsibility, and sustainable value creation. | APPROVED |
 | BRAND-003 | The visual identity combines Iranian-Islamic architecture and art with modern technology; it should remain authentic, refined, future-oriented, balanced, and readable. | APPROVED |
 | BRAND-004 | Public claims must remain truthful: do not promise guaranteed results or invent clients, statistics, testimonials, case studies, or execution history. Classify each service as Ready, Under Development, or Future Roadmap before presenting its readiness. | APPROVED |
-| BRAND-005 | The official Persian brand tagline is «مسیر هوشمندانه رشد کسب‌وکار». It supersedes the previous tagline «رشد دیجیتال، با هدایت الهی», which is no longer displayed. Owner approval: 2026-11-21. | APPROVED |
+| BRAND-005 | The official Persian brand tagline is «مسیر هوشمندانه رشد کسب‌وکار». It supersedes the previous tagline «رشد دیجیتال، با هدایت الهی», which is no longer displayed. Owner approval: 2026-11-21. | SUPERSEDED — 2026-12-05 |
 | BRAND-006 | The owner approved v4 as the final WEBHODA logo design on 2026-12-01. The design source is `docs/branding/logo/WEBHODA-logo-final-candidate-v4.svg`. Its byte-identical theme asset is `assets/images/branding/webhoda-logo.svg`. The prior decision to use the full mark in the homepage Hero remains in effect. Header presentation is pending responsive and accessibility UI testing under TECH-006. | SUPERSEDED |
 | BRAND-007 | On 2026-12-01, the owner approved the original reference image from the latest WEBHODA logo design review as the new official logo, superseding BRAND-006. Preserve its geometry, lettering, colors, globe, orbit, guidance path, arrow, and composition without alteration. Earlier logo files were backed up outside the theme; the owner reports removing them from the theme and placing the new image in the logo folder. The final image filename and WordPress display remain unverified. The approved full-mark-in-Hero direction remains unchanged; header presentation still requires responsive and accessibility testing under TECH-006. | SUPERSEDED |
 | BRAND-008 | On 2026-12-02, the owner designated the Phase 1 `webhoda-master-approved.png` as the sole official master and approved all packaged PNG/WebP derivatives and Persian and Latin lockups. The approved horizontal logo is used in the Header, Mobile Header and Footer. Existing SVGs remain valid complementary artwork, and the approved central Hero SVG retains its current presentation. No new logo SVG is required. This supersedes BRAND-007. | APPROVED |
@@ -28,7 +50,7 @@ Only explicit owner-approved decisions belong in the approved register. Suggesti
 | DESIGN-003 | The homepage information architecture contains Header, Hero, Services, Portfolio/Case Studies, Why WEBHODA, and final CTA/Footer. | APPROVED |
 | DESIGN-004 | Hero may include people or other living beings only in a limited, purposeful supporting role. Iranian-Islamic architecture and WEBHODA's architectural identity must remain dominant; composition must preserve artistic balance, brand clarity, and readability. | APPROVED |
 | CONTENT-001 | The supplied Why WEBHODA copy is approved and must not be rewritten without explicit owner permission. | APPROVED |
-| CONTENT-002 | The six proposed service categories are not evidence that the services are operationally ready. Each service's readiness must be confirmed by the owner and represented truthfully as Ready, Under Development, or Future Roadmap. | APPROVED |
+| CONTENT-002 | Service categories, including the accepted eight-domain architecture, are not evidence that the services are operationally ready. Each service's readiness must be confirmed by the owner and represented truthfully as Ready, Under Development, or Future Roadmap. | APPROVED |
 | TYPE-001 | Persian primary font: Estedad; Persian fallback: Vazirmatn. English primary font: Inter; English fallback: Plus Jakarta Sans. | APPROVED |
 | TYPE-002 | Fonts are to be hosted locally; do not use a font CDN. | APPROVED |
 | TECH-001 | The site uses WordPress, LocalWP, and the custom `agency-theme` theme, based on a Hybrid Classic PHP Theme with controlled Gutenberg support. | APPROVED |
@@ -158,6 +180,6 @@ Never convert a proposal into an approved decision. When the owner approves a ne
 
 Sales is the central economic priority: identify genuine customer needs and value, build ethical profitable sales systems, measure outcomes, improve productivity and pursue sustainable prosperity. Technology, design, software, data, marketing and automation are means, not ends. Respect honesty, fairness, consent, privacy, accessibility, security and human welfare; no fabricated evidence, manipulative selling or guaranteed wealth, sales, rankings or human flourishing.
 
-This decision governs strategy, business growth, marketing, UI/UX, WordPress, QA and content. It does not authorize changes to BRAND-001/005/008, CONTENT-001, approved technical architecture, page URLs, live copy or publication. The foundational slogan is not automatically a replacement for the existing public tagline. CONTENT-002 remains binding. The 16-family, 205-title, 12-package catalog v0.1 and eight-stage growth engine are proposals pending owner review; not service-readiness evidence. The existing six drafts are preserved pending content and information architecture review. No new page count, navigation or service names are approved by this entry.
+Historical scope at 2026-12-04 (see current owner decisions above for the later commercial slogan, architecture and phase). This decision governs strategy, business growth, marketing, UI/UX, WordPress, QA and content. It does not authorize changes to BRAND-001/005/008, CONTENT-001, approved technical architecture, page URLs, live copy or publication. The foundational slogan is not automatically a replacement for the existing public tagline. CONTENT-002 remains binding. The 16-family, 205-title, 12-package catalog v0.1 and eight-stage growth engine are proposals pending owner review; not service-readiness evidence. The existing six drafts are preserved pending content and information architecture review. No new page count, navigation or service names are approved by this entry.
 
 Source: owner decision 2026-12-04, independently archived in `D:/WEBHODA-KNOWLEDGE/03-DECISIONS/WEBHODA-STRATEGIC-DECISION-2026-12-04.md`. Identifier STRATEGY-001 is assigned for register traceability, not a separate policy approval.

@@ -9,12 +9,12 @@
 
 ## During work
 - ChatGPT performs source reconciliation, audits, architecture review, and code review where tools permit.
-- Claude Chat Free works manually with files and content supplied by the owner. It has no assumed direct access to local files, terminal, or Git. Claude may analyze and produce scoped code or documentation; the owner applies approved changes manually. Do not spend Claude usage on inventories or comparisons ChatGPT can perform.
+- Codex performs authorized local implementation and testing using actual files. ChatGPT handles strategy, design, analysis and review; do not repeat completed analysis. The owner may apply verified documentation updates with PowerShell. Claude Chat Free is an optional independent reviewer using owner-supplied material; no assumed local access.
 - Audit is read-only. Implementation is limited to the approved scope.
 - Preserve approved copy, identifiers, architecture, and existing behavior unless the owner authorizes a change.
 - Escalate owner-level decisions, conflicts, irreversible actions, and scope changes.
 - Never claim a test passed unless it was actually run and its result observed.
-- Claude must not commit or push.
+- Codex and Claude must not stage, commit or push unless separately authorized by the owner (Claude has no assumed direct access).
 - The owner controls LocalWP acceptance and GitHub Desktop commit/push unless another route is explicitly authorized.
 
 ### Approved Gutenberg implementation constraint
